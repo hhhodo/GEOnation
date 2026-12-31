@@ -47,14 +47,41 @@
   });
   form.querySelector('[data-file-remove]').addEventListener('click', function () { file.value = ''; nameEl.textContent = ''; sizeEl.textContent = ''; list.hidden = true; });
 
-  var send = function () {
-    var f = form.elements;
+  /* 전송: data-w3f-key(Web3Forms 액세스 키)가 있으면 서버로 전송, 없거나 실패하면 메일 작성 창(mailto)으로 안내 */
+  var sending = false;
+  var mailTo = form.getAttribute('data-mail-to');
+  var clearForm = function () { form.reset(); list.hidden = true; nameEl.textContent = ''; sizeEl.textContent = ''; };
+  var viaMailto = function (f) {
     var body = ['업체명: ' + f.company.value, '담당자(직급): ' + f.name.value, '이메일: ' + f.email.value, '연락처: ' + f.phone.value, '', '[문의내용]', f.message.value].join('\n');
-    var url = 'mailto:' + form.getAttribute('data-mail-to') + '?subject=' + encodeURIComponent('[홈페이지 문의] ' + f.subject.value) + '&body=' + encodeURIComponent(body);
-    show('정상적으로 접수되었습니다', function () {
-      form.reset(); list.hidden = true; nameEl.textContent = ''; sizeEl.textContent = '';
-    });
+    var url = 'mailto:' + mailTo + '?subject=' + encodeURIComponent('[홈페이지 문의] ' + f.subject.value) + '&body=' + encodeURIComponent(body);
+    show('메일 작성 창을 엽니다. 창이 열리지 않으면 ' + mailTo + ' 으로 직접 보내 주세요.');
     window.location.href = url;
+  };
+  var send = function () {
+    if (sending) return;
+    var f = form.elements, key = form.getAttribute('data-w3f-key');
+    if (!key) return viaMailto(f);
+    var fd = new FormData();
+    fd.append('access_key', key);
+    fd.append('subject', '[홈페이지 문의] ' + f.subject.value);
+    fd.append('from_name', f.company.value);
+    fd.append('replyto', f.email.value);
+    fd.append('업체명', f.company.value);
+    fd.append('담당자(직급)', f.name.value);
+    fd.append('이메일', f.email.value);
+    fd.append('연락처', f.phone.value);
+    fd.append('제목', f.subject.value);
+    fd.append('문의내용', f.message.value);
+    fd.append('botcheck', '');
+    sending = true; submit.disabled = true;
+    fetch('https://api.web3forms.com/submit', { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (j && j.success) show('정상적으로 접수되었습니다', clearForm);
+        else throw new Error('fail');
+      })
+      .catch(function () { viaMailto(f); })
+      .then(function () { sending = false; submit.disabled = false; });
   };
   var run = function () {
     var reqs = [].slice.call(form.querySelectorAll('[data-req]'));

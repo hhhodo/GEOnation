@@ -33,10 +33,10 @@ Footer        — wide — logo | company facts
 <link rel="stylesheet" href="css/styles.css?v=202612311400">
 <link rel="stylesheet" href="css/site.css?v=202612311400">
 <link rel="stylesheet" href="css/gch.css?v=202612311500">
-<link rel="stylesheet" href="css/pages-about.css?v=202612311400">
+<link rel="stylesheet" href="css/pages-sub2.css?v=202612311600">
 <link rel="stylesheet" href="css/legal.css?v=202612311700">
 </head>
-<body data-solid data-fly-page>
+<body class="pg-sub2" data-solid data-fly-page>
 
 <!-- ============================== HEADER ============================== -->
 <header class="gch" id="siteHeader">
@@ -61,70 +61,69 @@ Footer        — wide — logo | company facts
 </nav>
 
 <main id="top">
-<!-- ============================== HERO (이미지 확대) ============================== -->
-<section class="grow grow--hero" data-grow>
-  <div class="grow__stage">
-    <div class="grow__slot"></div>
-    <div class="grow__media" data-grow-media data-grow-shade>
-      <img src="assets/img/about/hero.jpg" alt="아이디어 전구를 들고 있는 손">
-      <span class="grow__scrim"></span>
+<!-- ============================== HERO (라운드 카드 → 전체 화면) ============================== -->
+<section class="gs-wrap" data-size="pc" data-pin="css" style="--gs-e:0">
+  <div class="gs-stage">
+    <div class="gs-box">
+      <img class="gs-img" src="assets/img/sub2/hero.webp" alt="">
+      <div class="gs-dim"></div>
     </div>
-    <div class="grow__text" data-grow-text>
-      <p class="grow__lead">최고의 제품과 최고의 기술을 전 세계에 제공하는 기업, 지오네이션 주식회사</p>
-      <h1 class="grow__title">회사 소개</h1>
+    <div class="gs-text">
+      <p class="gs-lead">최고의 제품과 최고의 기술을 전 세계에 제공하는 기업, 지오네이션 주식회사</p>
+      <h1 class="gs-title">회사 소개</h1>
     </div>
   </div>
 </section>
-<nav class="subnav subnav--static" aria-label="회사 소개 메뉴"><ul class="subnav__list"><li><a href="about.html">회사 소개</a></li><li><a href="certificates.html">인증</a></li><li><a href="location.html" class=is-active aria-current=page>오시는 길</a></li></ul></nav>
 
-<!-- ============================== LOCATION ============================== -->
-<section class="sec" id="location">
-  <div class="container container--wide">
-    <div class="sec__head">
-      <p class="sec__label">Location</p>
-      <h2 class="sec__title">오시는 길</h2>
-    </div>
-    <div class="locg">
-      <div class="locg__body">
-        <dl class="locg__list">
-          <div class="locg__row"><dt>우편번호</dt><dd>23516</dd></div>
-          <div class="locg__row"><dt>주소</dt><dd>인천광역시 검단구 마중4로 9 지오네이션(주)</dd></div>
-          <div class="locg__row"><dt>대표전화</dt><dd><a href="tel:0328584283">032-858-4283</a></dd></div>
-          <div class="locg__row"><dt>FAX</dt><dd>032-858-4284</dd></div>
-        </dl>
-        <figure class="locg__media"><iframe src="https://maps.google.com/maps?q=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC%20%EB%A7%88%EC%A4%914%EB%A1%9C%209%20%EC%A7%80%EC%98%A4%EB%84%A4%EC%9D%B4%EC%85%98&hl=ko&z=16&output=embed" title="지오네이션 오시는 길 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></figure>
-      </div>
-      <div class="locg__body">
-        <div class="locg__transit">
-          <h3 class="locg__sub">대중교통 이용시</h3>
-          <ul class="locg__items">
-            <li><span class="locg__badge locg__badge--line">인천2</span><p>검단오류(검단산업단지)역 하차 후 2번 출구</p></li>
-            <li><span class="locg__badge locg__badge--bus">간선</span><p>66번(검단오류역) 또는 79번 버스 승차 후 검단지식산업센터 정류장 하차</p></li>
-            <li><span class="locg__badge locg__badge--walk">도보</span><p>약 500m 이동 (약 7분)</p></li>
-          </ul>
+<!-- ============================== 오시는 길 ============================== -->
+<section class="geo" id="location">
+  <div class="geo__in">
+    <div class="geo__row geo__row--1">
+      <div class="geo__col">
+        <div class="geo-sec-head">
+          <p class="geo-sec-eyebrow">Location</p>
+          <h2 class="geo-sec-title">오시는 길</h2>
         </div>
-        <figure class="locg__media locg__media--guide"><img src="assets/img/pages/map.jpg" alt="지오네이션 약도" loading="lazy"></figure>
+        <ul class="geo-loc-list">
+          <li><span class="lbl">우편번호</span><span class="val">23516</span></li>
+          <li><span class="lbl">주소</span><span class="val">인천광역시 검단구 마중4로 9 지오네이션(주)</span></li>
+          <li><span class="lbl">대표전화</span><span class="val"><a href="tel:0328584283">032-858-4283</a></span></li>
+          <li><span class="lbl">FAX</span><span class="val">032-858-4284</span></li>
+        </ul>
       </div>
+      <div class="geo-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357b80076f0b9571%3A0xa67908999f4925f9!2z7KeA7Jik64Sk7J207IWYKOyjvCk!5e0!3m2!1sko!2skr!4v1796107244913!5m2!1sko!2skr" title="지오네이션(주) 위치" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </div>
+    <div class="geo__row geo__row--2">
+      <div class="geo__col">
+        <h3 class="geo-transit-title">대중교통 이용시</h3>
+        <ul class="geo-transit">
+          <li><span class="geo-badge subway">인천2</span><span>검단오류(검단산업단지)역 하차 후 2번 출구</span></li>
+          <li><span class="geo-badge bus">간선</span><span>66번(검단오류역) 또는 79번 버스 승차 후 검단지식산업센터 정류장 하차</span></li>
+          <li><span class="geo-badge walk">도보</span><span>약 500m 이동 (약 7분)</span></li>
+        </ul>
+      </div>
+      <img class="geo-img" src="assets/img/sub2/loc-map.png" alt="지오네이션 약도">
     </div>
   </div>
 </section>
 
-<!-- ============================== CTA (링크에 마우스를 올리면 배경·강조 교체) ============================== -->
-<section class="band band--links" data-cta-links data-state="b">
-  <img class="band__bg band__bg--a" src="assets/img/about/cta-a.jpg" alt="" loading="lazy">
-  <img class="band__bg band__bg--b" src="assets/img/about/cta-b.jpg" alt="" loading="lazy">
-  <span class="band__shade band__shade--a"></span>
-  <span class="band__shade band__shade--b"></span>
-  <div class="container container--wide">
-    <div class="band__inner">
-      <h2 class="band__title">지오네이션과 함께할 프로젝트가 있으신가요?</h2>
-      <div class="band__links">
-        <a class="band__link band__link--a" href="products.html" data-state-link="a"><span>제품 소개</span><i class="band__dot" aria-hidden="true"></i></a>
-        <a class="band__link band__link--b" href="contact.html" data-state-link="b"><span>문의하기</span><i class="band__dot" aria-hidden="true"></i></a>
-      </div>
+<!-- ============================== CTA ============================== -->
+<div class="gn-cta-wrap">
+  <section class="gn-cta" aria-labelledby="gn-cta-title">
+    <div class="gn-cta__bg" style="background-image:url('assets/img/sub2/cta.webp')" aria-hidden="true"></div>
+    <div class="gn-cta__bg gn-cta__bg--left" style="background-image:url('assets/img/sub2/cta-left.webp')" aria-hidden="true"></div>
+    <div class="gn-cta__bg gn-cta__bg--right" style="background-image:url('assets/img/sub2/cta.webp')" aria-hidden="true"></div>
+    <div class="gn-cta__inner">
+      <h2 class="gn-cta__title" id="gn-cta-title">지오네이션과 함께할 프로젝트가 있으신가요?</h2>
+      <nav class="gn-cta__links" data-active="right" aria-label="바로가기">
+        <a class="gn-cta__link gn-cta__link--left" href="products.html"><span>제품 소개</span><span class="gn-cta__dot" aria-hidden="true"></span></a>
+        <a class="gn-cta__link gn-cta__link--right" href="contact.html"><span>문의하기</span><span class="gn-cta__dot" aria-hidden="true"></span></a>
+      </nav>
     </div>
-  </div>
-</section>
+  </section>
+</div>
 
 </main>
 
@@ -137,6 +136,7 @@ Footer        — wide — logo | company facts
 
 <script src="js/main.js?v=202612311400" defer></script>
 <script src="js/gch.js?v=202612311500" defer></script>
+<script src="js/pages-sub2.js?v=202612311600" defer></script>
 <script src="js/legal.js?v=202612311700" defer></script>
 </body>
 </html>

@@ -33,10 +33,10 @@ Footer        — wide — logo | company facts
 <link rel="stylesheet" href="css/styles.css?v=202612311400">
 <link rel="stylesheet" href="css/site.css?v=202612311400">
 <link rel="stylesheet" href="css/gch.css?v=202612311500">
-<link rel="stylesheet" href="css/pages-about.css?v=202612311400">
+<link rel="stylesheet" href="css/pages-sub2.css?v=202612311600">
 <link rel="stylesheet" href="css/legal.css?v=202612311700">
 </head>
-<body data-solid data-fly-page>
+<body class="pg-sub2" data-solid data-fly-page>
 
 <!-- ============================== HEADER ============================== -->
 <header class="gch" id="siteHeader">
@@ -61,130 +61,126 @@ Footer        — wide — logo | company facts
 </nav>
 
 <main id="top">
-<!-- ============================== HERO (이미지 확대) ============================== -->
-<section class="grow grow--hero" data-grow>
-  <div class="grow__stage">
-    <div class="grow__slot"></div>
-    <div class="grow__media" data-grow-media data-grow-shade>
-      <img src="assets/img/about/hero.jpg" alt="아이디어 전구를 들고 있는 손">
-      <span class="grow__scrim"></span>
+<!-- ============================== HERO (라운드 카드 → 전체 화면) ============================== -->
+<section class="gs-wrap" data-size="pc" data-pin="css" style="--gs-e:0">
+  <div class="gs-stage">
+    <div class="gs-box">
+      <img class="gs-img" src="assets/img/sub2/hero.webp" alt="">
+      <div class="gs-dim"></div>
     </div>
-    <div class="grow__text" data-grow-text>
-      <p class="grow__lead">최고의 제품과 최고의 기술을 전 세계에 제공하는 기업, 지오네이션 주식회사</p>
-      <h1 class="grow__title">회사 소개</h1>
+    <div class="gs-text">
+      <p class="gs-lead">최고의 제품과 최고의 기술을 전 세계에 제공하는 기업, 지오네이션 주식회사</p>
+      <h1 class="gs-title">회사 소개</h1>
     </div>
   </div>
 </section>
-<nav class="subnav subnav--static" aria-label="회사 소개 메뉴"><ul class="subnav__list"><li><a href="about.html">회사 소개</a></li><li><a href="certificates.html" class=is-active aria-current=page>인증</a></li><li><a href="location.html">오시는 길</a></li></ul></nav>
+<nav class="gn-sub" aria-label="회사 소개 메뉴"><ul><li><a href="about.html">회사 소개</a></li><li><a href="certificates.html" class="is-active" aria-current="page">인증</a></li><li><a href="location.html">오시는 길</a></li></ul></nav>
 
-<!-- ============================== CERTIFICATES ============================== -->
-<section class="sec" id="certificates">
-  <div class="container container--wide">
-    <div class="sec__head">
-      <p class="sec__label">Patent &amp; Certificate</p>
-      <h2 class="sec__title">특허 및 인증</h2>
-    </div>
-    <h3 class="sec__sub">특허 · 상표</h3>
-    <div class="grid grid--rows mt-6">
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-cooling.jpg" alt="냉각 모듈 및 그 제조방법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">냉각 모듈 및 그 제조방법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-joint.jpg" alt="금속-수지 접합체 및 그 제조방법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">금속-수지 접합체 및 그 제조방법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-ti.webp" alt="수지-Ti 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">수지-Ti 금속 접합체 및 그 제조법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-sus.webp" alt="수지-SUS 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">수지-SUS 금속 접합체 및 그 제조법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-mg.webp" alt="수지-Mg 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">수지-Mg 금속 접합체 및 그 제조법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-fe2.webp" alt="수지-Fe 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">수지-Fe 금속 접합체 및 그 제조법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-housing.webp" alt="전자기기용 외장하우징의 제조방법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">전자기기용 외장하우징의 제조방법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-hetero.webp" alt="이종접합형 수지 금속 복합체 제조방법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">이종접합형 수지 금속 복합체 제조방법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-tank.webp" alt="우수한 접합성을 가지는 가스 저장탱크 및 그 제조방법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">우수한 접합성을 가지는 가스 저장탱크 및 그 제조방법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-mold.webp" alt="급가열 및 급냉각이 가능한 몰드를 이용한 수지 이송 성형방법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">급가열 및 급냉각이 가능한 몰드를 이용한 수지 이송 성형방법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-toa-mark.jpg" alt="TOA 상표등록증" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">TOA 상표등록증</h3></div>
-      </article></div>
-    </div>
-    <h3 class="sec__sub">인증 · 수상</h3>
-    <div class="grid grid--rows mt-6">
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-utac.jpg" alt="IATF 16949 CERTIFICATE" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">IATF 16949 CERTIFICATE</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-iso9001.jpg" alt="ISO 9001 인증서" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">ISO 9001 인증서</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-iso14001.jpg" alt="ISO 14001 인증서" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">ISO 14001 인증서</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-iso45001.webp" alt="베트남 법인 ISO 45001 인증서" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">베트남 법인 ISO 45001 인증서</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-award.jpg" alt="중소벤처기업부 장관표창장" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">중소벤처기업부 장관표창장</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-startup.jpg" alt="창업스타기업 지정서" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">창업스타기업 지정서</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc pcard__img--contain"><img src="assets/img/pages/cert-toa-tri.jpg" alt="TOADENKA TRI‑SYSTEM 협약서" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">TOADENKA TRI‑SYSTEM 협약서</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-sony-vn.jpg" alt="베트남 SONY GREEN PARTNER 인증서" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">베트남 SONY GREEN PARTNER 인증서</h3></div>
-      </article></div>
+<!-- ============================== 특허 및 인증 ============================== -->
+<section class="gn-pc" id="certificates">
+  <div class="gn-pc__inner">
+    <header class="gn-pc__head">
+      <p class="gn-pc__eyebrow">Patent &amp; Certificate</p>
+      <h2 class="gn-pc__title">특허 및 인증</h2>
+    </header>
+    <div class="gn-pc__grid">
+      <h3 class="gn-pc__subtitle gn-pc__subtitle--patent">특허 · 상표</h3>
+      <figure class="gn-pc__card" data-group="patent" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-01.webp" alt="냉각 모듈 및 그 제조방법 특허" loading="lazy"></div>
+        <figcaption class="gn-pc__name">냉각 모듈 및 그 제조방법 특허</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="patent" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-02.webp" alt="금속-수지 접합체 및 그 제조방법 특허" loading="lazy"></div>
+        <figcaption class="gn-pc__name">금속-수지 접합체 및 그 제조방법 특허</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="patent" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-03.webp" alt="수지-Ti 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
+        <figcaption class="gn-pc__name">수지-Ti 금속 접합체 및 그 제조법 특허</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="patent" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-04.webp" alt="수지-SUS 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
+        <figcaption class="gn-pc__name">수지-SUS 금속 접합체 및 그 제조법 특허</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="patent" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-05.webp" alt="수지-Mg 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
+        <figcaption class="gn-pc__name">수지-Mg 금속 접합체 및 그 제조법 특허</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="patent" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-06.webp" alt="수지-Fe 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
+        <figcaption class="gn-pc__name">수지-Fe 금속 접합체 및 그 제조법 특허</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="patent" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-07.webp" alt="전자기기용 외장하우징의 제조방법 특허" loading="lazy"></div>
+        <figcaption class="gn-pc__name">전자기기용 외장하우징의 제조방법 특허</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="patent" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-08.webp" alt="이종접합형 수지 금속 복합체 제조방법 특허" loading="lazy"></div>
+        <figcaption class="gn-pc__name">이종접합형 수지 금속 복합체 제조방법 특허</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="patent" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-09.webp" alt="우수한 접합성을 가지는 가스 저장탱크 및 그 제조방법 특허" loading="lazy"></div>
+        <figcaption class="gn-pc__name">우수한 접합성을 가지는 가스 저장탱크 및 그 제조방법 특허</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="patent" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-10.webp" alt="급가열 및 급냉각이 가능한 몰드를 이용한 수지 이송 성형방법 특허" loading="lazy"></div>
+        <figcaption class="gn-pc__name">급가열 및 급냉각이 가능한 몰드를 이용한 수지 이송 성형방법 특허</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="patent" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-11.webp" alt="TOA 상표등록증" loading="lazy"></div>
+        <figcaption class="gn-pc__name">TOA 상표등록증</figcaption>
+      </figure>
+      <h3 class="gn-pc__subtitle gn-pc__subtitle--cert">인증 · 수상</h3>
+      <figure class="gn-pc__card" data-group="cert" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-12.webp" alt="IATF 16949 CERTIFICATE" loading="lazy"></div>
+        <figcaption class="gn-pc__name">IATF 16949 CERTIFICATE</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="cert" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-13.webp" alt="ISO 9001 인증서" loading="lazy"></div>
+        <figcaption class="gn-pc__name">ISO 9001 인증서</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="cert" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-14.webp" alt="ISO 14001 인증서" loading="lazy"></div>
+        <figcaption class="gn-pc__name">ISO 14001 인증서</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="cert" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-15.webp" alt="베트남 법인 ISO 45001 인증서" loading="lazy"></div>
+        <figcaption class="gn-pc__name">베트남 법인 ISO 45001 인증서</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="cert" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-16.webp" alt="중소벤처기업부 장관표창장" loading="lazy"></div>
+        <figcaption class="gn-pc__name">중소벤처기업부 장관표창장</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="cert" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-17.webp" alt="창업스타기업 지정서" loading="lazy"></div>
+        <figcaption class="gn-pc__name">창업스타기업 지정서</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="cert" data-fit="contain">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-18.webp" alt="TOADENKA TRI‑SYSTEM 협약서" loading="lazy"></div>
+        <figcaption class="gn-pc__name">TOADENKA TRI‑SYSTEM 협약서</figcaption>
+      </figure>
+      <figure class="gn-pc__card" data-group="cert" data-fit="cover">
+        <div class="gn-pc__img"><img src="assets/img/sub2/cert-19.webp" alt="베트남 SONY GREEN PARTNER 인증서" loading="lazy"></div>
+        <figcaption class="gn-pc__name">베트남 SONY GREEN PARTNER 인증서</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<!-- ============================== CTA (링크에 마우스를 올리면 배경·강조 교체) ============================== -->
-<section class="band band--links" data-cta-links data-state="b">
-  <img class="band__bg band__bg--a" src="assets/img/about/cta-a.jpg" alt="" loading="lazy">
-  <img class="band__bg band__bg--b" src="assets/img/about/cta-b.jpg" alt="" loading="lazy">
-  <span class="band__shade band__shade--a"></span>
-  <span class="band__shade band__shade--b"></span>
-  <div class="container container--wide">
-    <div class="band__inner">
-      <h2 class="band__title">지오네이션과 함께할 프로젝트가 있으신가요?</h2>
-      <div class="band__links">
-        <a class="band__link band__link--a" href="products.html" data-state-link="a"><span>제품 소개</span><i class="band__dot" aria-hidden="true"></i></a>
-        <a class="band__link band__link--b" href="contact.html" data-state-link="b"><span>문의하기</span><i class="band__dot" aria-hidden="true"></i></a>
-      </div>
+<!-- ============================== CTA ============================== -->
+<div class="gn-cta-wrap">
+  <section class="gn-cta" aria-labelledby="gn-cta-title">
+    <div class="gn-cta__bg" style="background-image:url('assets/img/sub2/cta.webp')" aria-hidden="true"></div>
+    <div class="gn-cta__bg gn-cta__bg--left" style="background-image:url('assets/img/sub2/cta-left.webp')" aria-hidden="true"></div>
+    <div class="gn-cta__bg gn-cta__bg--right" style="background-image:url('assets/img/sub2/cta.webp')" aria-hidden="true"></div>
+    <div class="gn-cta__inner">
+      <h2 class="gn-cta__title" id="gn-cta-title">지오네이션과 함께할 프로젝트가 있으신가요?</h2>
+      <nav class="gn-cta__links" data-active="right" aria-label="바로가기">
+        <a class="gn-cta__link gn-cta__link--left" href="products.html"><span>제품 소개</span><span class="gn-cta__dot" aria-hidden="true"></span></a>
+        <a class="gn-cta__link gn-cta__link--right" href="contact.html"><span>문의하기</span><span class="gn-cta__dot" aria-hidden="true"></span></a>
+      </nav>
     </div>
-  </div>
-</section>
+  </section>
+</div>
 
 </main>
 
@@ -197,6 +193,7 @@ Footer        — wide — logo | company facts
 
 <script src="js/main.js?v=202612311400" defer></script>
 <script src="js/gch.js?v=202612311500" defer></script>
+<script src="js/pages-sub2.js?v=202612311600" defer></script>
 <script src="js/legal.js?v=202612311700" defer></script>
 </body>
 </html>
