@@ -1,0 +1,26 @@
+/* products.html — Figma 127:217 보정 (토큰만 사용) */
+/* 핵심기술: 좌 800 이미지 | 우 670 (텍스트 330 + 이미지 300x326) × 2단계 */
+.core2{display:grid;grid-template-columns:minmax(0,800fr) minmax(0,670fr);justify-content:space-between;align-items:center;gap:var(--space-8);}
+.core2__fig img{width:100%;height:auto;}
+.core2__list{display:flex;flex-direction:column;gap:var(--space-7);}
+.core2__row{display:grid;grid-template-columns:minmax(0,330fr) minmax(0,300fr);gap:var(--space-6);align-items:start;}
+.core2__item{display:flex;flex-direction:column;gap:var(--space-2);justify-content:center;align-self:center;}
+.core2__item .core3__no{padding-bottom:var(--space-3);line-height:var(--lh-h3);}
+.core2__item .core3__title{line-height:var(--lh-h3);}
+.core2__img{aspect-ratio:300/326;border:var(--border-1);border-radius:var(--radius-md);overflow:hidden;background:var(--color-canvas);}
+.core2__img img{width:100%;height:100%;object-fit:cover;}
+@media (max-width:1024px){
+  .core2{grid-template-columns:1fr;}
+}
+@media (max-width:560px){
+  .core2__row{grid-template-columns:1fr;}
+  .core2__img{max-width:var(--space-13);}
+}
+/* 구조 이미지 비율 (Figma 1059x581) */
+.pfig--struct{aspect-ratio:1059/581;}
+/* 양산성: 좌 헤더+설명 | 우 2x2 */
+.prodx__info .prod__lead{margin-top:var(--space-5);}
+.prodx__info .prod__lead + .prod__lead{margin-top:var(--space-3);}
+.prodx__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-5);align-items:stretch;}
+.prodx__grid .prod__cap{gap:var(--space-6);justify-content:flex-start;}
+@media (max-width:560px){.prodx__grid{grid-template-columns:1fr;}}

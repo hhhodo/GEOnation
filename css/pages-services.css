@@ -1,0 +1,133 @@
+/* =========================================================
+   services.html 전용 — Figma 129:260 기준 (site.css 이후 로드)
+   토큰 밖 Figma 지정값만 :root에 이름 붙여 선언
+   ========================================================= */
+:root{
+  --sv-fs-step:24px;                      /* 공정 단계명 · GCM 효과 제목 */
+  --sv-lime-050:#f2f8f3; --sv-lime-400:#6ba16f; --sv-lime-500:#4c8350; --sv-lime-600:#326a38;
+  --sv-gold-600:#c89105; --sv-paper:#f0efeb;
+}
+
+/* ---------- 섹션 간격 (Figma) ---------- */
+#areas{padding-bottom:180px;}
+#areas .sec__head{margin-bottom:var(--space-9);}
+#features{padding-bottom:var(--space-10);}
+#gcm{padding-bottom:0;}
+#gcm .sec__head,#applications .sec__head,#equipment .sec__head{margin-bottom:60px;}
+#applications{padding-top:var(--space-10);padding-bottom:0;}
+#equipment{padding-bottom:var(--space-10);}
+
+/* ---------- 사업영역: 4 타일 (382 x 631, gap 24) ---------- */
+.sv-tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-5);}
+.sv-tiles .tile{aspect-ratio:382/631;}
+.sv-tiles .tile::after{background:linear-gradient(to bottom,transparent,rgba(0,0,0,.8));}
+.sv-tiles .tile__body{padding:var(--space-7);}
+.sv-tiles .tile__text{max-width:none;color:var(--color-primary-100);}
+.tile--gcm .tile__fg{inset:auto;left:-40%;top:6%;width:180%;height:auto;object-fit:contain;transform:rotate(-20deg);transform-origin:50% 50%;}
+
+/* ---------- TRI SYSTEM: 770 + 60 + 770, 컬럼 안에 도판 ---------- */
+.sv-tri{gap:calc(var(--space-8) + var(--space-4));}
+.sv-tri__cols{align-items:center;gap:60px;}
+.sv-tri__cols > div{display:flex;flex-direction:column;gap:var(--space-3);}
+.sv-tri__sub{padding-top:0;}
+.sv-tri__text{padding-top:0;}
+.sv-tri__cols .sv-fig{width:100%;max-width:770px;}
+
+/* ---------- 01 접합강도 시험편 + 인장 사진 ---------- */
+.sv-str{border-radius:var(--radius-md);}
+.sv-str__img{display:flex;align-items:center;gap:59px;padding:82px 68px 82px 59px;background:var(--sv-paper);}
+.sv-str__diagram{position:relative;flex:none;width:300px;height:273px;overflow:hidden;}
+.sv-str__diagram img{position:absolute;left:-28.31%;top:-2.93%;width:327.08%;height:105.68%;max-width:none;}
+.sv-str__col{position:relative;flex:none;width:303px;padding-left:31px;}
+.sv-str__photo{display:block;width:272px;height:314px;border-radius:var(--radius-sm);object-fit:cover;object-position:50% 0;}
+.sv-str__pull,.sv-str__tag{position:absolute;background:var(--color-canvas);}
+.sv-str__pull{left:0;top:132px;width:71px;padding:10px;border-radius:var(--radius-sm);text-align:center;font-size:var(--fs-body-1);font-weight:var(--fw-strong);line-height:var(--lh-h3);letter-spacing:var(--tracking-kr);}
+.sv-str__tag{left:224px;padding:var(--space-2) var(--space-3);border-radius:var(--radius-circle);font-size:var(--fs-caption);font-weight:700;line-height:var(--lh-h3);letter-spacing:var(--tracking-kr);white-space:nowrap;}
+.sv-str__tag--resin{top:130px;color:var(--sv-lime-600);}
+.sv-str__tag--metal{top:172px;color:var(--sv-gold-600);}
+.sv-str__ln{position:absolute;height:2px;width:49.5px;}
+.sv-str__ln--resin{left:178px;top:148px;}
+.sv-str__ln--metal{left:179px;top:190px;width:49px;}
+.sv-str__dot{position:absolute;left:175px;width:8px;height:8px;}
+.sv-str__dot--resin{top:145px;}
+.sv-str__dot--metal{top:187px;}
+.sv-str__arrow{position:absolute;left:75px;width:40px;height:60px;}
+.sv-str__arrow--up{top:106.6px;}
+.sv-str__arrow--down{top:173px;}
+
+/* ---------- 적용기술-GCM (featured 720 + 56 + 826) ---------- */
+.sv-feature{display:flex;gap:56px;align-items:stretch;border-radius:var(--radius-md);overflow:hidden;background:var(--color-canvas);}
+.sv-feature__img{flex:none;width:720px;min-height:557px;display:flex;align-items:center;justify-content:center;gap:56px;border-radius:var(--radius-sm);background:var(--color-primary-050);}
+.sv-feature__prod{display:flex;flex-direction:column;align-items:center;gap:var(--space-4);}
+.sv-feature__crop{position:relative;width:230px;height:338px;overflow:hidden;mix-blend-mode:multiply;}
+.sv-feature__crop img{position:absolute;left:-75%;top:-12.5%;width:250%;height:125%;max-width:none;}
+.sv-feature__crop--fit img{inset:0;left:0;top:0;width:100%;height:100%;object-fit:contain;}
+.sv-feature__prod figcaption{font-size:var(--fs-caption);font-weight:500;line-height:var(--lh-body);color:var(--text-subtle);white-space:nowrap;}
+.sv-feature__body{flex:1 1 0;min-width:1px;display:flex;flex-direction:column;justify-content:center;gap:40px;}
+.sv-feature__head{display:flex;flex-direction:column;gap:14px;}
+.sv-feature__title{font-size:var(--fs-h3);font-weight:var(--fw-strong);line-height:var(--lh-h3);letter-spacing:var(--tracking-kr);}
+.sv-feature__lead{font-size:var(--fs-body-2);line-height:var(--lh-h3);color:var(--text-subtle);}
+.sv-effects{list-style:none;}
+.sv-effects li{display:flex;flex-direction:column;gap:var(--space-2);padding-block:18px;border-bottom:var(--border-1);}
+.sv-effects__title{width:200px;font-size:var(--sv-fs-step);font-weight:var(--fw-strong);line-height:var(--lh-h3);color:var(--sv-lime-500);}
+.sv-effects__text{font-size:var(--fs-caption);line-height:var(--lh-body);color:var(--text-subtle);}
+
+/* ---------- 적용기술: 4열 카드 (gap 20 / 60) ---------- */
+.sv-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:60px 20px;align-items:stretch;}
+.sv-grid4 .sv-app{height:auto;gap:var(--space-6);padding:20px;}
+.sv-grid4 .sv-app__img{height:150px;}
+.sv-grid4 .sv-app__body{gap:var(--space-2);padding:0;}
+.sv-grid4 .sv-app__title{font-size:var(--fs-body-1);line-height:var(--lh-h3);}
+.sv-grid4 .sv-app__text{font-size:var(--fs-body-2);line-height:var(--lh-body);}
+.sv-grid4 .sv-app--cover .sv-app__img{border-radius:var(--radius-sm);}
+.sv-grid4 .sv-app--cover .sv-app__img img{object-fit:cover;}
+
+/* ---------- 주요설비 ---------- */
+.sv-eqgrp + .sv-eqgrp{margin-top:calc(var(--space-9) + var(--space-1));}
+.sv-eqgrp__title{margin-bottom:var(--space-6);font-size:var(--fs-h2);font-weight:var(--fw-strong);line-height:var(--lh-h3);letter-spacing:var(--tracking-kr);}
+.sv-eq{gap:40px;}
+.sv-eq__img--fit{background:var(--color-primary-050);}
+.sv-eq__img--fit img{object-fit:contain;mix-blend-mode:multiply;}
+.sv-dl--eq{margin-top:calc(-1 * var(--space-5));}
+.sv-dl--eq > div{grid-template-columns:163px 1fr;column-gap:0;}
+.sv-dl--eq dt{font-size:var(--fs-body-2);line-height:var(--lh-body);}
+.sv-dl--eq dt small{font-size:var(--fs-caption);line-height:var(--lh-body);}
+.sv-vn .tbl{min-width:960px;font-size:var(--fs-body-2);line-height:var(--lh-body);letter-spacing:var(--tracking-kr);}
+.sv-vn .tbl th,.sv-vn .tbl td{padding:var(--space-4) var(--space-3);}
+.sv-vn .tbl tbody th{vertical-align:middle;}
+.sv-vn .tbl tbody tr:last-child td{border-bottom:0;}
+.sv-vn .tbl small{font-size:var(--fs-caption);}
+.sv-vn .tbl tbody tr:not(:last-child) td{border-bottom:var(--border-1);}
+.sv-vn .tbl tbody th[rowspan]{border-bottom:var(--border-1);}
+.sv-proc__flow{display:flex;justify-content:space-between;gap:var(--space-5);list-style:none;}
+.sv-proc__step{display:flex;flex-direction:column;align-items:center;gap:40px;}
+.sv-proc__icon{display:flex;align-items:center;justify-content:center;width:80px;height:80px;border-radius:var(--radius-circle);background:var(--sv-lime-050);}
+.sv-proc__icon img{display:block;width:40px;height:40px;}
+.sv-proc__txt{display:flex;flex-direction:column;align-items:center;gap:var(--space-2);white-space:nowrap;}
+.sv-proc__no{font-size:var(--fs-caption);line-height:var(--lh-body);letter-spacing:0;color:var(--sv-lime-400);}
+.sv-proc__name{font-size:var(--sv-fs-step);font-weight:var(--fw-strong);line-height:var(--lh-h3);letter-spacing:var(--tracking-kr);}
+
+/* ---------- 신뢰성 분석장비: 304 x 5, gap 20 / 60 ---------- */
+.sv-an--fit .sv-an__img{padding:20px;}
+.sv-an--fit .sv-an__img img{object-fit:contain;mix-blend-mode:multiply;}
+
+/* ---------- 반응형 ---------- */
+@media (max-width:1100px){
+  .sv-tiles{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .sv-tiles .tile{aspect-ratio:3/4;}
+  .sv-tri__cols{align-items:stretch;}
+  .sv-grid4{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .sv-feature{flex-direction:column;gap:var(--space-6);}
+  .sv-feature__img{width:100%;min-height:0;padding:var(--space-6) var(--space-4);gap:var(--space-5);flex-wrap:wrap;}
+  .sv-feature__body{padding:0 var(--space-4) var(--space-6);}
+  .sv-str__img{flex-direction:column;padding:var(--space-6) var(--space-4);gap:var(--space-5);}
+  .sv-proc__flow{flex-wrap:wrap;justify-content:center;row-gap:var(--space-7);}
+  .sv-proc__step{width:calc((100% - 2 * var(--space-5)) / 3);}
+  #areas{padding-bottom:var(--space-10);}
+}
+@media (max-width:640px){
+  .sv-tiles,.sv-grid4{grid-template-columns:1fr;}
+  .sv-proc__step{width:calc((100% - var(--space-5)) / 2);}
+  .sv-effects__title{width:auto;}
+  .sv-feature__crop{width:100%;max-width:230px;}
+}

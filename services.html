@@ -16,13 +16,15 @@ spacing=space-10 (sections) / space-section
 <!--
 Layout Declaration — services.html
 Hero          — full-bleed bg, wide inner — 8 (title + lead)
-Areas         — wide — 4-4-4
+Areas         — wide — 3-3-3-3 (4 tiles)
 TRI SYSTEM    — wide — 5-7
 Features      — wide — rows 4-8
 Keywords      — wide — 6-6
-Applications  — wide — 4-4-4
-Equipment     — wide — rows 5-7
-Analysis      — wide — 4-4-4
+GCM           — wide — featured 5-7
+Applications  — wide — 3-3-3-3
+
+Equipment     — wide — Korea 4-4-4 / Vietnam table / process 6 steps
+Analysis      — wide — 5 cols (5+4)
 CTA           — full-bleed — centered + 6-6 link tiles
 Footer        — wide — logo | company facts
 -->
@@ -35,8 +37,9 @@ Footer        — wide — logo | company facts
 <meta name="description" content="지오네이션 서비스 소개: 금속과 플라스틱 접합사업, 자동차 부품사업, 전기·전자 부품사업과 TRI SYSTEM 접합기술.">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
-<link rel="stylesheet" href="css/styles.css?v=202611031343">
-<link rel="stylesheet" href="css/site.css?v=202611031343">
+<link rel="stylesheet" href="css/styles.css?v=202612311400">
+<link rel="stylesheet" href="css/site.css?v=202612311400">
+<link rel="stylesheet" href="css/pages-services.css?v=202612311400">
 </head>
 <body data-solid data-fly-page>
 
@@ -45,11 +48,19 @@ Footer        — wide — logo | company facts
   <div class="site-header__inner">
     <a href="index.html" class="logo" aria-label="GEO Nation"><img src="assets/img/logo.png" alt="GEO Nation"></a>
     <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
-      <div class="main-nav__item"><a href="about.html">회사 소개</a><ul class="main-nav__sub"><li><a href="about.html">어바웃 어스</a></li><li><a href="history.html">연혁</a></li><li><a href="certificates.html">인증</a></li><li><a href="location.html">오시는 길</a></li></ul></div>
+      <div class="main-nav__item"><a href="about.html">회사 소개</a><ul class="main-nav__sub"><li><a href="about.html">회사 소개</a></li><li><a href="certificates.html">인증</a></li><li><a href="location.html">오시는 길</a></li></ul></div>
       <a href="products.html">제품 소개</a>
       <a href="services.html" aria-current="page">서비스 소개</a>
       <a href="contact.html">문의하기</a>
     </nav>
+    <div class="global" data-global>
+      <button class="global__btn" type="button" aria-haspopup="true" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 4 6 4 9.5s-1.4 6.7-4 9.5c-2.6-2.8-4-6-4-9.5s1.4-6.7 4-9.5z"/></svg><span>Global</span></button>
+      <ul class="global__list">
+        <li><a href="https://gcm-geonation.imweb.me/" target="_blank" rel="noopener" lang="ko">한국어</a></li>
+        <li><a href="https://gcm-geonation-eng.imweb.me/" target="_blank" rel="noopener" lang="en">English</a></li>
+        <li><a href="https://gcm-geonation-jp.imweb.me/" target="_blank" rel="noopener" lang="ja">日本語</a></li>
+      </ul>
+    </div>
     <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -73,11 +84,12 @@ Footer        — wide — logo | company facts
 <!-- ============================== AREAS ============================== -->
 <section class="sec" id="areas">
   <div class="container container--wide">
-    <div class="sec__head"><p class="sec__label">Services</p><h2 class="sec__title">3가지 서비스 영역</h2></div>
+    <div class="sec__head"><p class="sec__label">Applications</p><h2 class="sec__title">사업영역</h2></div>
     <div class="sv-tiles">
       <a class="tile" href="#tri"><img src="assets/img/biz-metal.png" alt="금속과 플라스틱 접합" loading="lazy"><span class="tile__body"><span class="tile__title">금속과 플라스틱 접합사업</span><span class="tile__text">지오네이션의 모리오카연구소와 토아덴카와의 공동연구개발을 통해 금속과 수지의 접합기술 및 양산기술 확보를 실현</span></span></a>
       <a class="tile" href="#tri"><img src="assets/img/biz-auto.png" alt="자동차 부품" loading="lazy"><span class="tile__body"><span class="tile__title">자동차 부품사업</span><span class="tile__text">자동차 경량화, 방수, 강성 등 자동차 부품별 고객 니즈에 맞춘 최적화된 접합 솔루션 제공</span></span></a>
       <a class="tile" href="#tri"><img src="assets/img/biz-electronic.png" alt="전기·전자 부품" loading="lazy"><span class="tile__body"><span class="tile__title">전기 · 전자 부품사업</span><span class="tile__text">금속 소재별 최적화된 접합 기술을 보유하고 있으며, 고객의 요구에 맞춰 표면처리 및 사출 · 접합까지 One Stop 진행 가능</span></span></a>
+      <a class="tile tile--gcm" href="#gcm"><img class="tile__bg" src="assets/img/pages/sv-gcm-tile-bg.jpg" alt="" loading="lazy"><img class="tile__fg" src="assets/img/pages/sv-gcm-700.png" alt="GCM 하이브리드 리퀴드 콜드 플레이트" loading="lazy"><span class="tile__body"><span class="tile__title">GCM제조사업</span><span class="tile__text">고발열 장비를 빠르고 안정적으로 식혀주는 하이브리드 리퀴드 콜드 플레이트를 제조합니다.</span></span></a>
     </div>
   </div>
 </section>
@@ -88,27 +100,43 @@ Footer        — wide — logo | company facts
     <div class="sv-tri">
       <div class="sec__head"><p class="sec__label">TRI SYSTEM</p><h2 class="sec__title">금속과 플라스틱 접합기술</h2></div>
       <div class="sv-tri__cols">
-        <div><h3 class="sv-tri__sub">1. 금속과 플라스틱(이종 소재) 접합 사업</h3><p class="sv-tri__text">접착제를 사용하지 않고 금속과 수지를 접합하는 신개념 접합 기술입니다. 강력한 접합 강도, 우수한 기밀성(방수 성능), 높은 양산 적용성을 자랑하기 때문에 스마트폰, 자동차, 소형 가전 제품 등 다양한 분야에서 적용되고 있습니다. 접합력과 기밀성(방수 성능)이 뛰어나 방수나 기밀을 요하는 제품에 수요가 많을 것이며, 형상의 제약을 받지 않기 때문에 앞으로 더 넓은 분야에서 활용될 것으로 기대되고 있습니다. 현재 전세계 스마트폰에 당사 접합 기술이 수년간 적용되어 검증이 된 세계 최고의 기술입니다.</p></div>
-        <div><h3 class="sv-tri__sub">2. TRI-SYSTEM 기술개요</h3><p class="sv-tri__text">보통의 인서트 성형에서는 금속과 수지와의 접합면에 접합기구가 없기 때문에 접착제나 기계가공이 필요하였습니다. 그로인해 접합면에 틈이 생기고 기계적 강도가 약하다는 약점이 있습니다. 그러나 본 기술에서는 금속에 표면처리를 통해 나노 구조체 접합막(화학적 결합)을 형성하여 강력하고 균일한 접합을 구현합니다. 따라서 접합면의 복잡한 가공이 필요없이 형상의 제약을 받지 않고 자유로운 설계가 가능하며, 우수한 기밀성과 방수성, 가혹조건의 환경에서도 동일한 성능을 발휘합니다.</p></div>
-      </div>
-      <div class="sv-tri__figs">
-        <figure class="sv-fig sv-fig--tri"><div class="sv-fig__img" style="--h:351px"><img src="assets/img/pages/tri-process.jpg" alt="TRI SYSTEM 공정: 양극 산화 Process 후 인서트 사출" loading="lazy"></div><figcaption class="sv-fig__cap">TRI SYSTEM이란? — 양극산화로 금속 표면에 TRI막을 형성한 뒤 수지를 인서트 사출하여 일체화합니다.</figcaption></figure>
-        <figure class="sv-fig "><div class="sv-fig__img" style="--h:352px"><img src="assets/img/pages/tri-diagram.jpg" alt="양극산화 Process와 인서트 사출을 통한 일체 접합 공정도" loading="lazy"></div><figcaption class="sv-fig__cap">양극산화 Process → 인서트 사출을 통한 일체 접합</figcaption></figure>
+        <div><h3 class="sv-tri__sub">1. 금속과 플라스틱(이종 소재) 접합 사업</h3><p class="sv-tri__text">접착제를 사용하지 않고 금속과 수지를 접합하는 신개념 접합 기술입니다. 강력한 접합 강도, 우수한 기밀성(방수 성능), 높은 양산 적용성을 자랑하기 때문에 스마트폰, 자동차, 소형 가전 제품 등 다양한 분야에서 적용되고 있습니다. 접합력과 기밀성(방수 성능)이 뛰어나 방수나 기밀을 요하는 제품에 수요가 많을 것이며, 형상의 제약을 받지 않기 때문에 앞으로 더 넓은 분야에서 활용될 것으로 기대되고 있습니다. 현재 전 세계 스마트폰에 당사 접합 기술이 수년간 적용되어 검증이 된 세계 최고의 기술입니다.</p>
+          <figure class="sv-fig sv-fig--tri"><div class="sv-fig__img" style="--h:351px"><img src="assets/img/pages/tri-process.jpg" alt="TRI SYSTEM 공정: 양극 산화 Process 후 인서트 사출" loading="lazy"></div><figcaption class="sv-fig__cap">TRI SYSTEM이란? — 양극산화로 금속 표면에 TRI막을 형성한 뒤 수지를 인서트 사출하여 일체화합니다.</figcaption></figure>
+        </div>
+        <div><h3 class="sv-tri__sub">2. TRI-SYSTEM 기술개요</h3><p class="sv-tri__text">보통의 인서트 성형에서는 금속과 수지와의 접합면에 접합기구가 없기 때문에 접착제나 기계가공이 필요하였습니다. 그로인해 접합면에 틈이 생기고 기계적 강도가 약하다는 약점이 있습니다. 그러나 본 기술에서는 금속에 표면처리를 통해 나노 구조체 접합막(화학적 결합)을 형성하여 강력하고 균일한 접합을 구현합니다. 따라서 접합면의 복잡한 가공이 필요없이 형상의 제약을 받지 않고 자유로운 설계가 가능하며, 우수한 기밀성과 방수성, 가혹조건의 환경에서도 동일한 성능을 발휘합니다.</p>
+          <figure class="sv-fig "><div class="sv-fig__img" style="--h:352px"><img src="assets/img/pages/tri-diagram.jpg" alt="양극산화 Process와 인서트 사출을 통한 일체 접합 공정도" loading="lazy"></div><figcaption class="sv-fig__cap">양극산화 Process → 인서트 사출을 통한 일체 접합</figcaption></figure>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============================== FEATURES ============================== -->
-<section class="sec sv-last" id="features">
+<section class="sec" id="features">
   <div class="container container--wide">
     <div class="sec__head"><p class="sec__label">TRI SYSTEM Features</p><h2 class="sec__title">TRI SYSTEM 특징</h2></div>
     <div class="sv-feat">
       <div>
         <div class="sv-feat__head"><p class="sv-feat__no">01</p><h3 class="sv-feat__title">뛰어난 접합강도</h3><p class="sv-feat__text">금속표면에 TRI-System으로 형성되는 접합막에 의해 금속과 수지가 강력하게 접합하며, 접착제의 분자간 결합과는 비교되지 않을 정도의 접합강도를 보증합니다.</p></div>
         <div class="sv-row sv-row--20">
-          <figure class="sv-fig sv-fig--tint"><div class="sv-fig__img" style="--h:418px"><img src="assets/img/pages/tri-strength.jpg" alt="접합강도 시험편: 수지 42mm, 금속 40mm, 폭 12mm, 접합부 3mm" loading="lazy"></div><figcaption class="sv-fig__cap">시험편: 수지 42mm · 금속 40mm · 폭 12mm · 접합부 3mm</figcaption></figure>
-          <div class="sv-tbl sv-tbl--w789"><div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">소재 (AI 6061 T6)</th><th scope="col">인장강도 (MPa)</th></tr></thead><tbody><tr><th scope="row">PP</th><td>15 MPa ~ 20 MPa</td></tr><tr><th scope="row">PPS</th><td>40 MPa ~ 50 MPa</td></tr><tr><th scope="row">PBT</th><td>35 MPa ~ 45 MPa</td></tr><tr><th scope="row">PA6</th><td>35 MPa ~ 50 MPa</td></tr><tr><th scope="row">PA66</th><td>45 MPa ~ 55 MPa</td></tr><tr><th scope="row">PPA</th><td>35 MPa ~ 50 MPa</td></tr></tbody></table></div></div>
+          <figure class="sv-fig sv-str">
+            <div class="sv-str__img">
+              <div class="sv-str__diagram"><img src="assets/img/pages/tri-strength.jpg" alt="접합강도 시험편: 수지 42mm, 금속 40mm, 폭 12mm, 접합부 3mm" loading="lazy"></div>
+              <div class="sv-str__col">
+                <img class="sv-str__photo" src="assets/img/pages/tri-strength-photo.jpg" alt="인장 시험 사진: 수지와 금속 시편을 당기는 방향" loading="lazy">
+                <span class="sv-str__pull">당기는<br>방향</span>
+                <span class="sv-str__tag sv-str__tag--resin">수지</span>
+                <img class="sv-str__ln sv-str__ln--resin" src="assets/img/pages/sv-line-resin.svg" alt="">
+                <img class="sv-str__dot sv-str__dot--resin" src="assets/img/pages/sv-dot.svg" alt="">
+                <span class="sv-str__tag sv-str__tag--metal">금속</span>
+                <img class="sv-str__ln sv-str__ln--metal" src="assets/img/pages/sv-line-metal.svg" alt="">
+                <img class="sv-str__dot sv-str__dot--metal" src="assets/img/pages/sv-dot.svg" alt="">
+                <img class="sv-str__arrow sv-str__arrow--up" src="assets/img/pages/sv-arrow-up.svg" alt="">
+                <img class="sv-str__arrow sv-str__arrow--down" src="assets/img/pages/sv-arrow-down.svg" alt="">
+              </div>
+            </div>
+          </figure>
+          <div class="sv-tbl sv-tbl--w789"><div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">소재 (Al 6061 T6)</th><th scope="col">인장강도 (MPa)</th></tr></thead><tbody><tr><th scope="row">PP</th><td>15 MPa ~ 20 MPa</td></tr><tr><th scope="row">PPS</th><td>40 MPa ~ 50 MPa</td></tr><tr><th scope="row">PBT</th><td>35 MPa ~ 45 MPa</td></tr><tr><th scope="row">PA6</th><td>35 MPa ~ 50 MPa</td></tr><tr><th scope="row">PA66</th><td>45 MPa ~ 55 MPa</td></tr><tr><th scope="row">PPA</th><td>35 MPa ~ 50 MPa</td></tr></tbody></table></div></div>
         </div>
       </div>
       <div>
@@ -157,12 +185,37 @@ Footer        — wide — logo | company facts
   </div>
 </section>
 
+<!-- ============================== APPLICATIONS-GCM ============================== -->
+<section class="sec sv-gcm" id="gcm">
+  <div class="container container--wide">
+    <div class="sec__head"><p class="sec__label">Applications</p><h2 class="sec__title">적용기술-GCM</h2></div>
+    <div class="sv-feature">
+      <div class="sv-feature__img">
+        <figure class="sv-feature__prod"><div class="sv-feature__crop"><img src="assets/img/pages/sv-gcm-700.png" alt="NVIDIA AI GPU 1,000W+ 용 GCM" loading="lazy"></div><figcaption>NVIDIA AI GPU 1,000W+</figcaption></figure>
+        <figure class="sv-feature__prod"><div class="sv-feature__crop sv-feature__crop--fit"><img src="assets/img/pages/sv-gcm-400.png" alt="Intel CPU 400W 용 GCM" loading="lazy"></div><figcaption>Intel CPU 400W</figcaption></figure>
+      </div>
+      <div class="sv-feature__body">
+        <div class="sv-feature__head">
+          <h3 class="sv-feature__title">AI 데이터센터 GPU용<br>하이브리드 리퀴드 콜드 플레이트 (GCM)</h3>
+          <p class="sv-feature__lead">TRI 금속·플라스틱 접합 기술을 적용해 금속 하우징을 고방열 수지(PPS)로 대체한 수냉식 콜드 플레이트</p>
+        </div>
+        <ul class="sv-effects">
+          <li><h4 class="sv-effects__title">50% 초경량화</h4><p class="sv-effects__text">하우징을 수지(PPS)로 대체해 무게를 절반으로 줄여 랙 밀도 2배</p></li>
+          <li><h4 class="sv-effects__title">결로·누수 제로</h4><p class="sv-effects__text">O-ring·볼트 없는 K-TRI 분자 접합으로 15Bar 내압, 단열로 결로 차단</p></li>
+          <li><h4 class="sv-effects__title">압도적 양산성</h4><p class="sv-effects__text">진공 브레이징·CNC 없이 1사이클 수십 초 사출 성형</p></li>
+          <li><h4 class="sv-effects__title">제조원가 30% 절감</h4><p class="sv-effects__text">Cu 가공 최소화와 플라스틱 사출·접합 기술 융합</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============================== APPLICATIONS ============================== -->
 <section class="sec sv-apps" id="applications">
   <div class="container container--wide">
     <div class="sec__head"><p class="sec__label">Applications</p><h2 class="sec__title">적용기술</h2></div>
-    <div class="sv-grid5">
-      <article class="sv-app"><div class="sv-app__img"><img src="assets/img/pages/app-honda.jpg" alt="Honda Ultra Capacitor" loading="lazy"></div><div class="sv-app__body"><h3 class="sv-app__title">Honda Ultra Capacitor 적용</h3><p class="sv-app__text">Poly Phenylene Sulfide 수지(PPS) + AL(알루미늄) 접합</p></div></article>
+    <div class="sv-grid4">
+      <article class="sv-app"><div class="sv-app__img"><img src="assets/img/pages/app-honda.jpg" alt="Honda Ultra Capacitor" loading="lazy"></div><div class="sv-app__body"><h3 class="sv-app__title">Honda Ultra Capacitor 적용</h3><p class="sv-app__text">Poly Phenylene Sulfide 수지 (PPS) + AL(알루미늄) 접합</p></div></article>
       <article class="sv-app"><div class="sv-app__img"><img src="assets/img/pages/app-liion.jpg" alt="자동차용 Lithium-ion 2차 전지 Cover 전극 Module" loading="lazy"></div><div class="sv-app__body"><h3 class="sv-app__title">자동차용 Lithium-ion 2차 전지 Cover 전극 Module</h3><p class="sv-app__text">고압력 방수, 내구성 및 고강도접합 · 소형화, 원가절감, 생산성 향상</p></div></article>
       <article class="sv-app"><div class="sv-app__img"><img src="assets/img/pages/app-parts.jpg" alt="고기밀 connector, 방열·절연 부품, Digital Camera 부품" loading="lazy"></div><div class="sv-app__body"><h3 class="sv-app__title">고기밀 connector · 방열 절연 부품 · Digital Camera 부품</h3><p class="sv-app__text">고기밀·절연이 요구되는 소형 정밀 부품</p></div></article>
       <article class="sv-app"><div class="sv-app__img"><img src="assets/img/pages/app-fcev.jpg" alt="FCEV Tank" loading="lazy"></div><div class="sv-app__body"><h3 class="sv-app__title">FCEV Tank</h3><p class="sv-app__text">수소연료전지차 수소 탱크에 TRI 기술 적용</p></div></article>
@@ -170,7 +223,7 @@ Footer        — wide — logo | company facts
       <article class="sv-app"><div class="sv-app__img"><img src="assets/img/pages/app-ultracap.jpg" alt="Ultra Capacitor" loading="lazy"></div><div class="sv-app__body"><h3 class="sv-app__title">Ultra Capacitor</h3><p class="sv-app__text">3000F / 2.7V Supercapacitor</p></div></article>
       <article class="sv-app"><div class="sv-app__img"><img src="assets/img/pages/app-actioncam.jpg" alt="방수 초소형 액션캠" loading="lazy"></div><div class="sv-app__body"><h3 class="sv-app__title">방수 초소형 액션캠</h3><p class="sv-app__text">방수 성능이 요구되는 초소형 액션캠 · 드론 카메라</p></div></article>
       <article class="sv-app"><div class="sv-app__img"><img src="assets/img/pages/app-watch.jpg" alt="Waterproof Watch" loading="lazy"></div><div class="sv-app__body"><h3 class="sv-app__title">Waterproof Watch</h3><p class="sv-app__text">방수 스마트 워치 (HUAWEI WATCH D)</p></div></article>
-      <article class="sv-app"><div class="sv-app__img"><img src="assets/img/pages/app-smartphone.jpg" alt="Smart Phone Metal Case" loading="lazy"></div><div class="sv-app__body"><h3 class="sv-app__title">Smart Phone Metal Case</h3><p class="sv-app__text">삼성전자 · LG전자 · SONY · HUAWEI · OPPO · VIVO 등 스마트폰 Metal Case 방수 접합</p></div></article>
+      <article class="sv-app sv-app--cover"><div class="sv-app__img"><img src="assets/img/pages/app-smartphone.jpg" alt="Smart Phone Metal Case" loading="lazy"></div><div class="sv-app__body"><h3 class="sv-app__title">Smart Phone Metal Case</h3><p class="sv-app__text">삼성전자 · LG전자 · SONY · HUAWEI · OPPO · VIVO 등 스마트폰 Metal Case 방수 접합</p></div></article>
     </div>
   </div>
 </section>
@@ -179,10 +232,49 @@ Footer        — wide — logo | company facts
 <section class="sec" id="equipment">
   <div class="container container--wide">
     <div class="sec__head"><p class="sec__label">Equipment</p><h2 class="sec__title">주요설비</h2></div>
+    <div class="sv-eqgrp">
+    <h3 class="sv-eqgrp__title">한국 · 인천 본사</h3>
     <div class="sv-eq">
       <article class="sv-eq__col"><figure class="sv-eq__img"><img src="assets/img/pages/eq-tri.jpg" alt="TRI 표면처리 LINE" loading="lazy"></figure><h3 class="sv-eq__title">TRI 표면처리 LINE</h3><dl class="sv-dl sv-dl--eq"><div><dt>메이커</dt><dd>창안</dd></div><div><dt>사양</dt><dd>자동 LINE</dd></div><div><dt>수량</dt><dd>2</dd></div><div><dt>생산 Capa (월)<br><small>모바일 기준</small></dt><dd>3600K</dd></div><div><dt>비고</dt><dd>자동 표면처리 LINE</dd></div></dl></article>
-      <article class="sv-eq__col"><figure class="sv-eq__img"><img src="assets/img/pages/eq-inj1.jpg" alt="사출기 1" loading="lazy"></figure><h3 class="sv-eq__title">사출기 1</h3><dl class="sv-dl sv-dl--eq"><div><dt>메이커</dt><dd>우진프라임</dd></div><div><dt>사양</dt><dd>150T</dd></div><div><dt>수량</dt><dd>1</dd></div><div><dt>생산 Capa (월)<br><small>모바일 기준</small></dt><dd>50K</dd></div><div><dt>비고</dt><dd>수직 사출기</dd></div></dl></article>
-      <article class="sv-eq__col"><figure class="sv-eq__img"><img src="assets/img/pages/eq-inj2.jpg" alt="사출기 2" loading="lazy"></figure><h3 class="sv-eq__title">사출기 2</h3><dl class="sv-dl sv-dl--eq"><div><dt>메이커</dt><dd>우진프라임</dd></div><div><dt>사양</dt><dd>110T</dd></div><div><dt>수량</dt><dd>1</dd></div><div><dt>생산 Capa (월)<br><small>모바일 기준</small></dt><dd>50K</dd></div><div><dt>비고</dt><dd>수직 사출기</dd></div></dl></article>
+      <article class="sv-eq__col"><figure class="sv-eq__img sv-eq__img--fit"><img src="assets/img/pages/eq-inj1.jpg" alt="사출기 1" loading="lazy"></figure><h3 class="sv-eq__title">사출기 1</h3><dl class="sv-dl sv-dl--eq"><div><dt>메이커</dt><dd>우진프라임</dd></div><div><dt>사양</dt><dd>150T</dd></div><div><dt>수량</dt><dd>1</dd></div><div><dt>생산 Capa (월)<br><small>모바일 기준</small></dt><dd>50K</dd></div><div><dt>비고</dt><dd>수직 사출기</dd></div></dl></article>
+      <article class="sv-eq__col"><figure class="sv-eq__img sv-eq__img--fit"><img src="assets/img/pages/eq-inj2.jpg" alt="사출기 2" loading="lazy"></figure><h3 class="sv-eq__title">사출기 2</h3><dl class="sv-dl sv-dl--eq"><div><dt>메이커</dt><dd>우진프라임</dd></div><div><dt>사양</dt><dd>110T</dd></div><div><dt>수량</dt><dd>1</dd></div><div><dt>생산 Capa (월)<br><small>모바일 기준</small></dt><dd>50K</dd></div><div><dt>비고</dt><dd>수직 사출기</dd></div></dl></article>
+    </div>
+    </div>
+    <div class="sv-eqgrp">
+      <h3 class="sv-eqgrp__title">베트남 · 생산법인</h3>
+      <div class="sv-vn"><div class="tbl-wrap"><table class="tbl">
+        <thead><tr><th scope="col">구분</th><th scope="col">설비</th><th scope="col">메이커</th><th scope="col">사양</th><th scope="col">수량</th><th scope="col">생산 Capa (월)</th><th scope="col">비고</th></tr></thead>
+        <tbody>
+          <tr><th scope="row" rowspan="2">표면처리</th><td class="t-left">TRI LINE (A~D)</td><td>CHANG AN KOREA</td><td>AUTO Line</td><td>4</td><td>—</td><td>—</td></tr>
+          <tr><td class="t-left">Anodizing LINE</td><td>CHANG AN VIETNAM</td><td>Manual Line</td><td>1</td><td>—</td><td>—</td></tr>
+          <tr><th scope="row" rowspan="6">사출</th><td class="t-left">사출기 1</td><td>Sumitomo</td><td>130T</td><td>2</td><td><small>모바일 기준</small>100K</td><td>고속/고압</td></tr>
+          <tr><td class="t-left">Sumitomo 220T</td><td>Sumitomo</td><td>220T</td><td>4</td><td><small>모바일 기준</small>200K</td><td>고속/고압</td></tr>
+          <tr><td class="t-left">사출기 2</td><td>우진프라임</td><td>200T</td><td>2</td><td><small>모바일 기준</small>100K</td><td>고속/고압</td></tr>
+          <tr><td class="t-left">우진프라임 220T</td><td>우진프라임</td><td>220T</td><td>8</td><td><small>모바일 기준</small>400K</td><td>정밀/안정성형</td></tr>
+          <tr><td class="t-left">우진프라임 250T</td><td>우진프라임</td><td>250T</td><td>3</td><td><small>모바일 기준</small>150K</td><td>고속/고압</td></tr>
+          <tr><td class="t-left">우진프라임 350T</td><td>우진프라임</td><td>350T</td><td>2</td><td><small>모바일 기준</small>100K</td><td>고속/고압</td></tr>
+          <tr><th scope="row" rowspan="3">가공 (CNC)</th><td class="t-left">CNC tapping</td><td>Ugint</td><td>PT600S</td><td>22</td><td>—</td><td>—</td></tr>
+          <tr><td class="t-left">CNC MCT</td><td>Hans</td><td>540T</td><td>3</td><td>—</td><td>—</td></tr>
+          <tr><td class="t-left">CNC 가공기</td><td>Hans</td><td>T432D 2H2B</td><td>47</td><td>—</td><td>—</td></tr>
+          <tr><th scope="row" rowspan="4">조립</th><td class="t-left">Assy LINE 1</td><td>KVC VIETNAM</td><td>Complex line</td><td>2</td><td>—</td><td>—</td></tr>
+          <tr><td class="t-left">Assy LINE 2</td><td>KVC VIETNAM</td><td>Complex line</td><td>2</td><td>—</td><td>—</td></tr>
+          <tr><td class="t-left">Assy LINE 3</td><td>KVC VIETNAM</td><td>Complex line</td><td>2</td><td>—</td><td>—</td></tr>
+          <tr><td class="t-left">Assy LINE 4</td><td>KVC VIETNAM</td><td>Complex line</td><td>6</td><td>—</td><td>—</td></tr>
+          <tr><th scope="row" rowspan="2">도장</th><td class="t-left">PAINTING 1</td><td>KAWASAKI</td><td>다관절로봇</td><td>2 SET</td><td><small>스탠드 기준</small>93.6K</td><td>MLB 기준</td></tr>
+          <tr><td class="t-left">PAINTING 2</td><td>—</td><td>자동 건조라인 (179mm)</td><td>1 SET</td><td><small>스탠드 기준</small>93.6K</td><td>MLB 기준</td></tr>
+        </tbody>
+      </table></div></div>
+    </div>
+    <div class="sv-eqgrp sv-proc">
+      <h3 class="sv-eqgrp__title">생산 공정</h3>
+      <ol class="sv-proc__flow">
+        <li class="sv-proc__step"><span class="sv-proc__icon"><img src="assets/img/pages/proc-1.svg" alt="" width="40" height="40"></span><span class="sv-proc__txt"><span class="sv-proc__no">STEP 01</span><span class="sv-proc__name">설계</span></span></li>
+        <li class="sv-proc__step"><span class="sv-proc__icon"><img src="assets/img/pages/proc-2.svg" alt="" width="40" height="40"></span><span class="sv-proc__txt"><span class="sv-proc__no">STEP 02</span><span class="sv-proc__name">금형 제작</span></span></li>
+        <li class="sv-proc__step"><span class="sv-proc__icon"><img src="assets/img/pages/proc-3.svg" alt="" width="40" height="40"></span><span class="sv-proc__txt"><span class="sv-proc__no">STEP 03</span><span class="sv-proc__name">CNC 가공</span></span></li>
+        <li class="sv-proc__step"><span class="sv-proc__icon"><img src="assets/img/pages/proc-4.svg" alt="" width="40" height="40"></span><span class="sv-proc__txt"><span class="sv-proc__no">STEP 04</span><span class="sv-proc__name">TRI 표면처리</span></span></li>
+        <li class="sv-proc__step"><span class="sv-proc__icon"><img src="assets/img/pages/proc-5.svg" alt="" width="40" height="40"></span><span class="sv-proc__txt"><span class="sv-proc__no">STEP 05</span><span class="sv-proc__name">INSERT 사출</span></span></li>
+        <li class="sv-proc__step"><span class="sv-proc__icon"><img src="assets/img/pages/proc-6.svg" alt="" width="40" height="40"></span><span class="sv-proc__txt"><span class="sv-proc__no">STEP 06</span><span class="sv-proc__name">nickel plating</span></span></li>
+      </ol>
     </div>
   </div>
 </section>
@@ -192,15 +284,15 @@ Footer        — wide — logo | company facts
   <div class="container container--wide">
     <div class="sec__head"><p class="sec__label">Reliability Analysis</p><h2 class="sec__title">신뢰성 분석장비</h2></div>
     <div class="sv-grid5 sv-grid5--an">
-      <article class="sv-an"><div class="sv-an__img"><img src="assets/img/pages/an-specimen.jpg" alt="시편사출기" loading="lazy"></div><h3 class="sv-an__title">시편사출기</h3></article>
-      <article class="sv-an"><div class="sv-an__img"><img src="assets/img/pages/an-tensile.jpg" alt="인장력 시험기 (정밀하중측정)" loading="lazy"></div><h3 class="sv-an__title">인장력 시험기 (정밀하중측정)</h3></article>
-      <article class="sv-an"><div class="sv-an__img"><img src="assets/img/pages/an-helium.jpg" alt="헬륨리크시험기" loading="lazy"></div><h3 class="sv-an__title">헬륨리크시험기</h3></article>
+      <article class="sv-an sv-an--fit"><div class="sv-an__img"><img src="assets/img/pages/an-specimen.jpg" alt="시편사출기" loading="lazy"></div><h3 class="sv-an__title">시편사출기</h3></article>
+      <article class="sv-an sv-an--fit"><div class="sv-an__img"><img src="assets/img/pages/an-tensile.jpg" alt="인장력 시험기 (정밀하중측정)" loading="lazy"></div><h3 class="sv-an__title">인장력 시험기 (정밀하중측정)</h3></article>
+      <article class="sv-an sv-an--fit"><div class="sv-an__img"><img src="assets/img/pages/an-helium.jpg" alt="헬륨리크시험기" loading="lazy"></div><h3 class="sv-an__title">헬륨리크시험기</h3></article>
       <article class="sv-an"><div class="sv-an__img"><img src="assets/img/pages/an-thermal.jpg" alt="열충격설비" loading="lazy"></div><h3 class="sv-an__title">열충격설비</h3></article>
       <article class="sv-an"><div class="sv-an__img"><img src="assets/img/pages/an-humid.jpg" alt="항온항습기" loading="lazy"></div><h3 class="sv-an__title">항온항습기</h3></article>
-      <article class="sv-an"><div class="sv-an__img"><img src="assets/img/pages/an-salt.jpg" alt="염수분무설비" loading="lazy"></div><h3 class="sv-an__title">염수분무설비</h3></article>
+      <article class="sv-an sv-an--fit"><div class="sv-an__img"><img src="assets/img/pages/an-salt.jpg" alt="염수분무설비" loading="lazy"></div><h3 class="sv-an__title">염수분무설비</h3></article>
       <article class="sv-an"><div class="sv-an__img"><img src="assets/img/pages/an-3d.jpg" alt="3차원 측정기" loading="lazy"></div><h3 class="sv-an__title">3차원 측정기</h3></article>
-      <article class="sv-an"><div class="sv-an__img"><img src="assets/img/pages/an-2d.jpg" alt="비접촉 측정기 (2D)" loading="lazy"></div><h3 class="sv-an__title">비접촉 측정기 (2D)</h3></article>
-      <article class="sv-an"><div class="sv-an__img"><img src="assets/img/pages/an-sem.jpg" alt="FEG - SEM" loading="lazy"></div><h3 class="sv-an__title">FEG - SEM</h3></article>
+      <article class="sv-an sv-an--fit"><div class="sv-an__img"><img src="assets/img/pages/an-2d.jpg" alt="비접촉 측정기 (2D)" loading="lazy"></div><h3 class="sv-an__title">비접촉 측정기 (2D)</h3></article>
+      <article class="sv-an sv-an--fit"><div class="sv-an__img"><img src="assets/img/pages/an-sem.jpg" alt="FEG - SEM" loading="lazy"></div><h3 class="sv-an__title">FEG - SEM</h3></article>
     </div>
   </div>
 </section>
@@ -231,11 +323,11 @@ Footer        — wide — logo | company facts
       <a class="footer__logo" href="index.html" aria-label="GEO Nation"><img src="assets/img/logo.png" alt="GEO Nation"></a>
       <div class="fcol">
         <ul class="flinks">
-          <li><a href="#">이용약관</a></li>
-          <li><a href="#">개인정보취급방침</a></li>
+          <li><a href="https://gcm-geonation.imweb.me/?mode=policy" target="_blank" rel="noopener">이용약관</a></li>
+          <li><a href="https://gcm-geonation.imweb.me/?mode=privacy" target="_blank" rel="noopener">개인정보처리방침</a></li>
         </ul>
         <dl>
-          <div class="frow"><dt>설립일</dt><dd>2014년 6월 19일</dd><dt>대표이사</dt><dd>김효진</dd><dt>이메일</dt><dd><a href="mailto:cs@geo-nation.com">cs@geo-nation.com</a></dd><dt>사업자등록번호</dt><dd>131-86-*****</dd></div>
+          <div class="frow"><dt>설립일</dt><dd>2014년 6월 19일</dd><dt>대표이사</dt><dd>김효진</dd><dt>이메일</dt><dd><a href="mailto:cs@geo-nation.com">cs@geo-nation.com</a></dd><dt>사업자등록번호</dt><dd>131-86-61678</dd></div>
           <div class="frow"><dt>주소</dt><dd>인천광역시 검단구 마중4로 9 지오네이션(주)</dd><dt>대표전화</dt><dd><a href="tel:0328584283">032) 858-4283</a></dd></div>
         </dl>
       </div>
@@ -244,6 +336,6 @@ Footer        — wide — logo | company facts
   </div>
 </footer>
 
-<script src="js/main.js?v=202611031343" defer></script>
+<script src="js/main.js?v=202612311400" defer></script>
 </body>
 </html>

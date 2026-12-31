@@ -19,11 +19,11 @@ Hero          — full-bleed bg, wide inner — 8 (title + lead)
 KPI           — wide — 3-3-3-3
 GCM           — wide — 5-7
 Statement     — full-bleed — centered slogan
-Core tech     — wide — 7-5
+Core tech     — wide — head centered; 800 figure | 670 two steps (text 330 + image 300)
 Structure     — wide — 4-8
 Advantage     — wide — 5-7
 Performance   — wide — 6-6
-Production    — wide — header + 3-3-3-3
+Production    — wide — 6-6 (header+lead | 2x2 cards)
 Q&A           — wide — 7-5
 CTA           — full-bleed — centered + 6-6 link tiles
 Footer        — wide — logo | company facts
@@ -37,8 +37,9 @@ Footer        — wide — logo | company facts
 <meta name="description" content="GCM(GEO Nation Cold Plate Module): 금속과 수지의 하이브리드 접합기술(K-TRI Cu, Over Molding)로 구현한 AI 서버 냉각용 콜드플레이트 솔루션.">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
-<link rel="stylesheet" href="css/styles.css?v=202611031343">
-<link rel="stylesheet" href="css/site.css?v=202611031343">
+<link rel="stylesheet" href="css/styles.css?v=202612311400">
+<link rel="stylesheet" href="css/site.css?v=202612311400">
+<link rel="stylesheet" href="css/pages-products.css?v=202612311400">
 </head>
 <body data-solid data-fly-page>
 
@@ -47,11 +48,19 @@ Footer        — wide — logo | company facts
   <div class="site-header__inner">
     <a href="index.html" class="logo" aria-label="GEO Nation"><img src="assets/img/logo.png" alt="GEO Nation"></a>
     <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
-      <div class="main-nav__item"><a href="about.html">회사 소개</a><ul class="main-nav__sub"><li><a href="about.html">어바웃 어스</a></li><li><a href="history.html">연혁</a></li><li><a href="certificates.html">인증</a></li><li><a href="location.html">오시는 길</a></li></ul></div>
+      <div class="main-nav__item"><a href="about.html">회사 소개</a><ul class="main-nav__sub"><li><a href="about.html">회사 소개</a></li><li><a href="certificates.html">인증</a></li><li><a href="location.html">오시는 길</a></li></ul></div>
       <a href="products.html" aria-current="page">제품 소개</a>
       <a href="services.html">서비스 소개</a>
       <a href="contact.html">문의하기</a>
     </nav>
+    <div class="global" data-global>
+      <button class="global__btn" type="button" aria-haspopup="true" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 4 6 4 9.5s-1.4 6.7-4 9.5c-2.6-2.8-4-6-4-9.5s1.4-6.7 4-9.5z"/></svg><span>Global</span></button>
+      <ul class="global__list">
+        <li><a href="https://gcm-geonation.imweb.me/" target="_blank" rel="noopener" lang="ko">한국어</a></li>
+        <li><a href="https://gcm-geonation-eng.imweb.me/" target="_blank" rel="noopener" lang="en">English</a></li>
+        <li><a href="https://gcm-geonation-jp.imweb.me/" target="_blank" rel="noopener" lang="ja">日本語</a></li>
+      </ul>
+    </div>
     <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -81,13 +90,13 @@ Footer        — wide — logo | company facts
         <h2 class="sec__title">GCM이란?</h2>
         <p class="gcm__text">GCM (GEO Nation Cold Plate Module)이란 금속과 수지의 하이브리드 접합기술을 적용하여 데이터 센터 서버 냉각에 최적화된 하이브리드 콜드플레이트 솔루션입니다.</p>
         <dl class="gcm__dl">
-          <div class="gcm__row"><dt>모델 1</dt><dd>Ni도금 적용 — AI GPU/CPU 1,000W+ 대응</dd></div>
-          <div class="gcm__row"><dt>모델 2</dt><dd>Ni도금 적용 — AI GPU/CPU 1,000W+ 대응</dd></div>
-          <div class="gcm__row"><dt>모델 3</dt><dd>Ni도금 적용 — AI GPU/CPU 400W+ 대응</dd></div>
+          <div class="gcm__row"><dt>모델 1</dt><dd>NVIDIA AI GPU 1,000W+ 대응</dd></div>
+          <div class="gcm__row"><dt>모델 2</dt><dd>Intel CPU 700W 대응</dd></div>
+          <div class="gcm__row"><dt>모델 3</dt><dd>Intel CPU 400W 대응</dd></div>
         </dl>
       </div>
       <div class="s7">
-        <figure class="pfig pfig--models"><img src="assets/img/about/gcm-models.jpg" alt="GCM 모델 3종" loading="lazy"></figure>
+        <figure class="pfig pfig--models"><img src="assets/img/pages/pm-models.png" alt="GCM 모델 3종: NVIDIA AI GPU 1,000W+, Intel CPU 700W, Intel CPU 400W" loading="lazy"></figure>
       </div>
     </div>
   </div>
@@ -122,16 +131,21 @@ Footer        — wide — logo | company facts
       <p class="sec__label">GCM 핵심기술</p>
       <h2 class="sec__title">Zero-Leak를 완성시키는 실링 메커니즘</h2>
     </div>
-    <div class="core3">
-      <div class="core3__item"><p class="core3__no">01</p><h3 class="core3__title">금속과 수지결합</h3><p class="core3__text">K-TRI Cu 표면처리 후 PPS수지 인서트 사출로 일체화 접합</p></div>
-      <span class="core3__line" aria-hidden="true"></span>
-      <div class="core3__item"><p class="core3__no">02</p><h3 class="core3__title">수지와 수지 결합</h3><p class="core3__text">Over Molding 방식을 통한 수지간 접합.<br>동종수지의 고온성형에 의한 최종 기밀성</p></div>
-      <span class="core3__line" aria-hidden="true"></span>
-      <div class="core3__item"><p class="core3__no">03</p><h3 class="core3__title">구조적 결합</h3><p class="core3__text">Screw 적용으로 물리적 강도 및 수직 압력제어</p></div>
+    <div class="core2">
+      <figure class="core2__fig"><img src="assets/img/pages/pm-core.png" alt="GCM 단면 구조: 1 금속과 수지 접합부, 2 구조적 결합부" loading="lazy"></figure>
+      <div class="core2__list">
+        <div class="core2__row">
+          <div class="core2__item"><p class="core3__no">01</p><h3 class="core3__title">화학적・물리적 결합</h3><p class="core3__text">K-TRI Cu 표면처리 후<br>PPS수지 인서트 사출로 일체화 접합</p></div>
+          <figure class="core2__img"><img src="assets/img/pages/pm-core-1.png" alt="K-TRI Cu 표면처리 후 PPS수지 인서트 사출 접합 단면" loading="lazy"></figure>
+        </div>
+        <div class="core2__row">
+          <div class="core2__item"><p class="core3__no">02</p><h3 class="core3__title">구조적 결합</h3><p class="core3__text">최적화 설계로 물리적 강도 및 수직 압력제어</p></div>
+          <figure class="core2__img"><img src="assets/img/pages/pm-core-2.png" alt="수지 구조적 결합부 단면" loading="lazy"></figure>
+        </div>
+      </div>
     </div>
   </div>
 </section>
-
 <!-- ============================== STRUCTURE ============================== -->
 <section class="sec" id="structure">
   <div class="container container--wide">
@@ -140,12 +154,12 @@ Footer        — wide — logo | company facts
         <p class="sec__label">Structure</p>
         <h2 class="sec__title">GCM의 구조와<br>주요특징</h2>
         <h3 class="struct__sub">가혹한 환경 및 장기간 누수 위험성 개선</h3>
-        <p class="struct__text">O Ring의 한계를 정복한 금속과 수지의 접합기술(K-TRI Cu), Over Molding 기술</p>
+        <p class="struct__text">O-ring의 한계를 극복한 금속과 수지의 접합기술(K-TRI Cu), Over Molding 기술</p>
         <h3 class="struct__sub">경량화와 낮은 제조비용</h3>
         <p class="struct__text">Full Metal 가공 방식에서 고강도 수지 접합방식으로 무게 및 원가 감소</p>
       </div>
       <div class="s8">
-        <figure class="pfig pfig--struct"><img src="assets/img/about/gcm-structure.jpg" alt="GCM 분해 구조도: 오버 몰딩 커버, 스크류, 콜드플레이트, 베이스 플레이트" loading="lazy"></figure>
+        <figure class="pfig pfig--struct"><img src="assets/img/pages/pm-structure.png" alt="GCM 분해 구조도: 오버 몰딩 커버, 스크류, 콜드플레이트, 베이스 플레이트" loading="lazy"></figure>
       </div>
     </div>
   </div>
@@ -158,7 +172,7 @@ Footer        — wide — logo | company facts
       <p class="sec__label">Advantage</p>
       <h2 class="sec__title">GCM의 장점</h2>
     </div>
-    <div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">비교항목</th><th scope="col">기존 1<small>O-ring 사양</small></th><th scope="col">기존 2<small>FULL METAL 사양</small></th><th scope="col" class=is-key>GCM<small>(이종접합사양)</small></th></tr></thead><tbody><tr><th scope="row">기밀방식</th><td data-label="기존 1 · O-ring 사양">O-ring, 나사</td><td data-label="기존 2 · FULL METAL 사양">브레이징(brazing) or 마찰교반접합(FWS) 등의 용접</td><td data-label="GCM · 이종접합사양" class="is-key">K-TRI Cu, TRI 나사, Over Molding</td></tr><tr><th scope="row">Leakage</th><td data-label="기존 1 · O-ring 사양">고무부식/경화에 따른 누수 리스크</td><td data-label="기존 2 · FULL METAL 사양">열중격시 용접부 균열 리스크 존재</td><td data-label="GCM · 이종접합사양" class="is-key"><strong>[완전 Block]</strong><br>K-TRI Cu접합, 수지 오버몰드 영구 접착</td></tr><tr><th scope="row">결로방지</th><td data-label="기존 1 · O-ring 사양">METAL 표면의 온도저하에 따른 결로발생</td><td data-label="기존 2 · FULL METAL 사양">FULL METAL 표면 결로발생 리스크 큼</td><td data-label="GCM · 이종접합사양" class="is-key"><strong>[우수]</strong><br>PPS수지의 단열효과 → 결로발생 없음</td></tr><tr><th scope="row">중량</th><td data-label="기존 1 · O-ring 사양">상/하판 금속구조</td><td data-label="기존 2 · FULL METAL 사양">전체 금속구조</td><td data-label="GCM · 이종접합사양" class="is-key"><strong>[경량화]</strong><br>커버 및 하우징의 수지화 가능 (50~55%)</td></tr><tr><th scope="row">내식성 &amp; 수질유지</th><td data-label="기존 1 · O-ring 사양">고무성분의 이온 용출에 대한 우려</td><td data-label="기존 2 · FULL METAL 사양">이종금속/용접 플럭스의 부식 위험</td><td data-label="GCM · 이종접합사양" class="is-key"><strong>[우수]</strong><br>화학적으로 비활성인 PPS + 구리핀구조</td></tr><tr><th scope="row">양산성 &amp; 가격장점</th><td data-label="기존 1 · O-ring 사양">[양호]</td><td data-label="기존 2 · FULL METAL 사양">높은 가격의 용접 고정 필수, 비싼 재료비</td><td data-label="GCM · 이종접합사양" class="is-key"><strong>[우수]</strong><br>커버 플라스틱화로 원가 절감</td></tr></tbody></table></div>
+    <div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">비교항목</th><th scope="col">기존 1<small>O-ring 사양</small></th><th scope="col">기존 2<small>FULL METAL 사양</small></th><th scope="col" class=is-key>GCM<small>(이종접합사양)</small></th></tr></thead><tbody><tr><th scope="row">기밀방식</th><td data-label="기존 1 · O-ring 사양">O-ring, 나사</td><td data-label="기존 2 · FULL METAL 사양">브레이징(brazing) or 마찰교반접합(FSW) 등의 용접</td><td data-label="GCM · 이종접합사양" class="is-key">K-TRI Cu, Over Molding</td></tr><tr><th scope="row">Leakage</th><td data-label="기존 1 · O-ring 사양">고무부식/경화에 따른 누수 리스크</td><td data-label="기존 2 · FULL METAL 사양">열충격시 용접부 균열 리스크 존재</td><td data-label="GCM · 이종접합사양" class="is-key"><strong>[완전 Block]</strong><br>K-TRI Cu접합, 수지 오버몰드 영구 접착</td></tr><tr><th scope="row">결로방지</th><td data-label="기존 1 · O-ring 사양">METAL 표면의 온도저하에 따른 결로발생</td><td data-label="기존 2 · FULL METAL 사양">FULL METAL 표면 결로발생 리스크 큼</td><td data-label="GCM · 이종접합사양" class="is-key"><strong>[우수]</strong><br>PPS수지의 단열효과 → 결로발생 없음</td></tr><tr><th scope="row">중량</th><td data-label="기존 1 · O-ring 사양">상/하판 금속구조</td><td data-label="기존 2 · FULL METAL 사양">전체 금속구조</td><td data-label="GCM · 이종접합사양" class="is-key"><strong>[경량화]</strong><br>커버 및 하우징의 수지화 가능 (50~55%)</td></tr><tr><th scope="row">내식성 &amp; 수질유지</th><td data-label="기존 1 · O-ring 사양">고무성분의 이온 용출에 대한 우려</td><td data-label="기존 2 · FULL METAL 사양">이종금속/용접 플럭스의 부식 위험</td><td data-label="GCM · 이종접합사양" class="is-key"><strong>[우수]</strong><br>화학적으로 비활성인 PPS + 구리핀구조</td></tr><tr><th scope="row">양산성 &amp; 가격장점</th><td data-label="기존 1 · O-ring 사양">[양호]</td><td data-label="기존 2 · FULL METAL 사양">높은 가격의 용접 공정 필수, 비싼 재료비</td><td data-label="GCM · 이종접합사양" class="is-key"><strong>[우수]</strong><br>커버 플라스틱화로 원가 절감</td></tr></tbody></table></div>
   </div>
 </section>
 
@@ -170,13 +184,14 @@ Footer        — wide — logo | company facts
         <h2 class="perf__title">GCM의 적용분야와 냉각 퍼포먼스</h2>
         <div class="perf__row">
           <dl class="perf__dl"><div><dt>대응 TDP</dt><dd>GPU/CPU 400W ~ 1,000W 등의 고성능 프로세서에 적합</dd></div><div><dt>적용분야</dt><dd>추론AI, 학습용AI GPU 서버, 데이터 센터, SSD, 게이밍PC</dd></div><div><dt>구조적 우위성</dt><dd>열교환의 90% 이상을 담당하는 하부 동(Cu) 마이크로핀과 수지커버의 조합에 의하여 최적화된 열저항(Thermal Resistance)을 구현</dd></div></dl>
-          <figure class="pfig pfig--cfd"><img src="assets/img/pages/gcm-cfd.jpg" alt="GCM 열 유동 해석" loading="lazy"></figure>
+          <figure class="pfig pfig--cfd"><img src="assets/img/pages/pm-perf.png" alt="GCM 열 유동 해석" loading="lazy"></figure>
         </div>
       </div>
       <div class="perf__block">
         <h2 class="perf__title">Full Copper Plate와 GCM 성능 비교</h2>
-        <div class="perf__tbl"><div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">비교항목</th><th scope="col">Full Copper Cold Plate</th><th scope="col" class=is-key>GCM<small>(Copper + Plastic)</small></th></tr></thead><tbody><tr><th scope="row">전압 (V)</th><td>205</td><td class="is-key">205</td></tr><tr><th scope="row">출력전력 (W)</th><td>703</td><td class="is-key">703</td></tr><tr><th scope="row">Ambient 온도 (°C)</th><td>26.2</td><td class="is-key">25.8</td></tr><tr><th scope="row">CPU 온도 (°C)</th><td>50.6</td><td class="is-key">50.4</td></tr><tr><th scope="row">열저항</th><td>0.046</td><td class="is-key">0.046</td></tr></tbody></table></div></div>
+        <div class="perf__tbl"><div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">비교항목</th><th scope="col">Full Copper Cold Plate</th><th scope="col" class=is-key>GCM<small>(Copper + Plastic)</small></th></tr></thead><tbody><tr><th scope="row">전압 (V)</th><td>205</td><td class="is-key">205</td></tr><tr><th scope="row">출력전력 (W)</th><td>703</td><td class="is-key">703</td></tr><tr><th scope="row">Ambient 온도 (°C)</th><td>26.2</td><td class="is-key">25.8</td></tr><tr><th scope="row">CPU 온도 (°C)</th><td>58.3</td><td class="is-key">58.0</td></tr><tr><th scope="row">열저항</th><td>0.046</td><td class="is-key">0.046</td></tr></tbody></table></div></div>
         <p class="perf__note">TEST 조건 기준 비교 결과</p>
+      </div>
     </div>
   </div>
 </section>
@@ -184,14 +199,21 @@ Footer        — wide — logo | company facts
 <!-- ============================== PRODUCTION ============================== -->
 <section class="sec sec--tint" id="production">
   <div class="container container--wide">
-    <p class="sec__label">Mass Production &amp; Quality</p>
-    <h2 class="sec__title">압도적인 양산성과 품질관리체계</h2>
-    <p class="prod__lead">GEO Nation Vietnam의 대규모 생산체제로 AI서버 수요의 확대에 즉각 대응합니다. 베트남 자사공장(GEO Nation Vietnam)의 최적시설을 활용하여 <strong>월 50만개(500,000 units/month)</strong>의 안정화된 생산능력이 구축되어 있으며, 급증하는 AI서버 수요와 대규모 데이터 센터 구축에 따른 스케일 향상에도 유연하고 신속하게 대응합니다.</p>
-    <div class="grid prod">
-      <div class="s3"><div class="prod__cap"><p class="prod__cap-label">Monthly Capacity</p><p class="prod__cap-num">500,000<span>units / month</span></p></div></div>
-      <div class="s3"><div class="prod__card"><p class="prod__no">01</p><h3 class="prod__title">인서트성형에 의한 공정 단축</h3><p class="prod__text">복잡한 조립이나 고가의 브레이징 공정대신 사출성형으로 변경하여 생산의 리드타임을 크게 단축</p></div></div>
-      <div class="s3"><div class="prod__card"><p class="prod__no">02</p><h3 class="prod__title">엄격한 품질보증</h3><p class="prod__text">수작업 및 정밀 가공에 대한 의존도를 낮추어 대량생산시에도 높은 공정 능력지수(Cpk)와 균일한 품질을 보장</p></div></div>
-      <div class="s3"><div class="prod__card"><p class="prod__no">03</p><h3 class="prod__title">철저한 전수검사</h3><p class="prod__text">ISO인증에 기반한 엄격한 기준을 적용한 출하검사, LEAK검사 100% 실시</p></div></div>
+    <div class="grid grid--top prodx">
+      <div class="s6 prodx__info">
+        <p class="sec__label">Mass Production &amp; Quality</p>
+        <h2 class="sec__title">압도적인 양산성과 품질관리체계</h2>
+        <p class="prod__lead">GEO Nation Vietnam의 대규모 생산체제로 AI서버 수요의 확대에 즉각 대응합니다.</p>
+        <p class="prod__lead">베트남 자사공장(GEO Nation Vietnam)의 최적시설을 활용하여 월 50만개(500,000 units/month)의 안정화된 생산능력이 구축되어 있으며, 급증하는 AI서버 수요와 대규모 데이터 센터 구축에 따른 스케일 향상에도 유연하고 신속하게 대응합니다.</p>
+      </div>
+      <div class="s6">
+        <div class="prodx__grid">
+          <div class="prod__cap"><p class="prod__cap-label">Monthly Capacity</p><p class="prod__cap-num">500,000<span>units / month</span></p></div>
+          <div class="prod__card"><p class="prod__no">01</p><h3 class="prod__title">인서트성형에 의한 공정 단축</h3><p class="prod__text">복잡한 조립이나 고가의 브레이징 공정대신 사출성형으로 변경하여 생산의 리드타임을 크게 단축</p></div>
+          <div class="prod__card"><p class="prod__no">02</p><h3 class="prod__title">엄격한 품질보증</h3><p class="prod__text">정밀 사출 공정을 기반의 균일한 품질, 일관된 생산성, 엄격한 품질보증</p></div>
+          <div class="prod__card"><p class="prod__no">03</p><h3 class="prod__title">철저한 전수검사</h3><p class="prod__text">ISO인증에 기반한 엄격한 기준을 적용한 출하검사, LEAK검사 100% 실시</p></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -205,11 +227,11 @@ Footer        — wide — logo | company facts
       <div class="faq__item is-open">
         <button class="faq__q" type="button" aria-expanded="true"><span class="faq__mark">Q.</span><span class="faq__text">K-TRI Cu 기술이란?</span><i class="faq__icon" aria-hidden="true"></i></button>
         <div class="faq__a"><div class="faq__body">
-          <p class="faq__lead">물리적 앵커 효과 + 화학적 결합 + 표면 습윤성 확대, 이 세 가지가 동시에 작용해 강력하면서도 누출 없는 금속-수지 접합을 구현합니다.</p>
+          <p class="faq__lead">물리적 앵커 효과 + 화학적 결합 + 표면 습윤성 극대화, 이 세 가지가 동시에 작용해 강력하면서도 누출 없는 금속-수지 접합을 구현합니다.</p>
           <ol class="faq__steps">
             <li><strong>물리적 앵커 효과</strong><span>구리 표면을 화학적으로 엣칭해 마이크로·나노 레벨의 미세한 홀(Pore)과 동굴 구조를 만듭니다. 고온·고압 사출 때 용융된 PPS 수지가 이 구조 안쪽까지 스며든 뒤 냉각·고화되면서, 닻(앵커)을 내린 것처럼 금속과 단단히 맞물립니다. 수직 방향의 박리와 수평 방향의 틀어짐을 모두 막습니다.</span></li>
             <li><strong>화학적 결합</strong><span>TRI 처리로 구리 표면에 산화피막과 하이드록실기(-OH) 같은 관능기가 생깁니다. 약 300°C 이상으로 용융된 PPS 수지가 닿는 순간 수지의 고분자 사슬과 이 관능기가 공유결합·수소결합으로 이어져 분자 레벨의 강한 계면을 만듭니다.</span></li>
-            <li><strong>표면 습윤성 확대</strong><span>TRI 처리로 구리 표면 에너지가 높아져 수지가 뭉치거나 기포가 생기지 않고 요철 깊숙이 빈틈없이 스며들어, 누설경로가 생기는 것을 막습니다.</span></li>
+            <li><strong>표면 습윤성 확대</strong><span>TRI 처리로 구리 표면 에너지가 높아져 수지가 뭉치거나 기포가 생기지 않고 요철 깊숙이 빈틈없이 밀착되어, 누설경로가 생기는 것을 막습니다.</span></li>
           </ol>
         </div></div>
       </div>
@@ -227,7 +249,7 @@ Footer        — wide — logo | company facts
       </div>
       <div class="faq__item">
         <button class="faq__q" type="button" aria-expanded="false"><span class="faq__mark">Q.</span><span class="faq__text">고수압 환경에서 파손의 위험은 없는지?</span><i class="faq__icon" aria-hidden="true"></i></button>
-        <div class="faq__a"><div class="faq__body"><p>스크류 체결과 K-TRI Cu의 접합 밀폐 구조로, 요구되는 최대 동작 압력과 파괴 압력 사양을 넘는 내압 성능을 이미 입증했습니다.</p></div></div>
+        <div class="faq__a"><div class="faq__body"><p>K-TRI Cu의 접합 밀폐 구조로, 요구되는 최대 동작 압력과 파괴 압력 사양을 넘는 내압 성능을 이미 입증했습니다.</p></div></div>
       </div>
     </div>
   </div>
@@ -243,7 +265,7 @@ Footer        — wide — logo | company facts
     <div class="band__inner">
       <h2 class="band__title">지오네이션과 함께할 프로젝트가 있으신가요?</h2>
       <div class="band__links">
-        <a class="band__link band__link--a" href="services.html" data-state-link="a"><span>제품·서비스 소개</span><i class="band__dot" aria-hidden="true"></i></a>
+        <a class="band__link band__link--a" href="products.html" data-state-link="a"><span>제품 소개</span><i class="band__dot" aria-hidden="true"></i></a>
         <a class="band__link band__link--b" href="contact.html" data-state-link="b"><span>문의하기</span><i class="band__dot" aria-hidden="true"></i></a>
       </div>
     </div>
@@ -259,11 +281,11 @@ Footer        — wide — logo | company facts
       <a class="footer__logo" href="index.html" aria-label="GEO Nation"><img src="assets/img/logo.png" alt="GEO Nation"></a>
       <div class="fcol">
         <ul class="flinks">
-          <li><a href="#">이용약관</a></li>
-          <li><a href="#">개인정보취급방침</a></li>
+          <li><a href="https://gcm-geonation.imweb.me/?mode=policy" target="_blank" rel="noopener">이용약관</a></li>
+          <li><a href="https://gcm-geonation.imweb.me/?mode=privacy" target="_blank" rel="noopener">개인정보처리방침</a></li>
         </ul>
         <dl>
-          <div class="frow"><dt>설립일</dt><dd>2014년 6월 19일</dd><dt>대표이사</dt><dd>김효진</dd><dt>이메일</dt><dd><a href="mailto:cs@geo-nation.com">cs@geo-nation.com</a></dd><dt>사업자등록번호</dt><dd>131-86-*****</dd></div>
+          <div class="frow"><dt>설립일</dt><dd>2014년 6월 19일</dd><dt>대표이사</dt><dd>김효진</dd><dt>이메일</dt><dd><a href="mailto:cs@geo-nation.com">cs@geo-nation.com</a></dd><dt>사업자등록번호</dt><dd>131-86-61678</dd></div>
           <div class="frow"><dt>주소</dt><dd>인천광역시 검단구 마중4로 9 지오네이션(주)</dd><dt>대표전화</dt><dd><a href="tel:0328584283">032) 858-4283</a></dd></div>
         </dl>
       </div>
@@ -272,6 +294,6 @@ Footer        — wide — logo | company facts
   </div>
 </footer>
 
-<script src="js/main.js?v=202611031343" defer></script>
+<script src="js/main.js?v=202612311400" defer></script>
 </body>
 </html>

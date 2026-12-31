@@ -30,8 +30,9 @@ Footer        — wide — logo | company facts
 <meta name="description" content="지오네이션 인증 및 특허: IATF 16949, ISO 9001, ISO 14001, SONY Green Partner, 금속-수지 접합 특허.">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
-<link rel="stylesheet" href="css/styles.css?v=202611031343">
-<link rel="stylesheet" href="css/site.css?v=202611031343">
+<link rel="stylesheet" href="css/styles.css?v=202612311400">
+<link rel="stylesheet" href="css/site.css?v=202612311400">
+<link rel="stylesheet" href="css/pages-about.css?v=202612311400">
 </head>
 <body data-solid data-fly-page>
 
@@ -40,11 +41,19 @@ Footer        — wide — logo | company facts
   <div class="site-header__inner">
     <a href="index.html" class="logo" aria-label="GEO Nation"><img src="assets/img/logo.png" alt="GEO Nation"></a>
     <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
-      <div class="main-nav__item"><a href="about.html" aria-current="page">회사 소개</a><ul class="main-nav__sub"><li><a href="about.html">어바웃 어스</a></li><li><a href="history.html">연혁</a></li><li><a href="certificates.html" aria-current=page>인증</a></li><li><a href="location.html">오시는 길</a></li></ul></div>
+      <div class="main-nav__item"><a href="about.html" aria-current="page">회사 소개</a><ul class="main-nav__sub"><li><a href="about.html">회사 소개</a></li><li><a href="certificates.html" aria-current=page>인증</a></li><li><a href="location.html">오시는 길</a></li></ul></div>
       <a href="products.html">제품 소개</a>
       <a href="services.html">서비스 소개</a>
       <a href="contact.html">문의하기</a>
     </nav>
+    <div class="global" data-global>
+      <button class="global__btn" type="button" aria-haspopup="true" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 4 6 4 9.5s-1.4 6.7-4 9.5c-2.6-2.8-4-6-4-9.5s1.4-6.7 4-9.5z"/></svg><span>Global</span></button>
+      <ul class="global__list">
+        <li><a href="https://gcm-geonation.imweb.me/" target="_blank" rel="noopener" lang="ko">한국어</a></li>
+        <li><a href="https://gcm-geonation-eng.imweb.me/" target="_blank" rel="noopener" lang="en">English</a></li>
+        <li><a href="https://gcm-geonation-jp.imweb.me/" target="_blank" rel="noopener" lang="ja">日本語</a></li>
+      </ul>
+    </div>
     <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -59,19 +68,66 @@ Footer        — wide — logo | company facts
       <span class="grow__scrim"></span>
     </div>
     <div class="grow__text" data-grow-text>
-      <p class="grow__lead">품질경영 인증과 금속-수지 접합 특허로 기술력을 증명합니다.</p>
-      <h1 class="grow__title">인증</h1>
+      <p class="grow__lead">최고의 제품과 최고의 기술을 전 세계에 제공하는 기업, 지오네이션 주식회사</p>
+      <h1 class="grow__title">회사 소개</h1>
     </div>
   </div>
 </section>
-<nav class="subnav subnav--static" aria-label="회사 소개 메뉴"><ul class="subnav__list"><li><a href="about.html">About Us</a></li><li><a href="history.html">연혁</a></li><li><a href="certificates.html" class=is-active aria-current=page>인증</a></li><li><a href="location.html">오시는 길</a></li></ul></nav>
+<nav class="subnav subnav--static" aria-label="회사 소개 메뉴"><ul class="subnav__list"><li><a href="about.html">회사 소개</a></li><li><a href="certificates.html" class=is-active aria-current=page>인증</a></li><li><a href="location.html">오시는 길</a></li></ul></nav>
 
 <!-- ============================== CERTIFICATES ============================== -->
 <section class="sec" id="certificates">
   <div class="container container--wide">
     <div class="sec__head">
       <p class="sec__label">Patent &amp; Certificate</p>
-      <h2 class="sec__title">인증 및 특허</h2>
+      <h2 class="sec__title">특허 및 인증</h2>
+    </div>
+    <h3 class="sec__sub">특허 · 상표</h3>
+    <div class="grid grid--rows mt-6">
+      <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-cooling.jpg" alt="냉각 모듈 및 그 제조방법 특허" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">냉각 모듈 및 그 제조방법 특허</h3></div>
+      </article></div>
+      <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-joint.jpg" alt="금속-수지 접합체 및 그 제조방법 특허" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">금속-수지 접합체 및 그 제조방법 특허</h3></div>
+      </article></div>
+      <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-ti.webp" alt="수지-Ti 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">수지-Ti 금속 접합체 및 그 제조법 특허</h3></div>
+      </article></div>
+      <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-sus.webp" alt="수지-SUS 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">수지-SUS 금속 접합체 및 그 제조법 특허</h3></div>
+      </article></div>
+      <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-mg.webp" alt="수지-Mg 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">수지-Mg 금속 접합체 및 그 제조법 특허</h3></div>
+      </article></div>
+      <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-fe2.webp" alt="수지-Fe 금속 접합체 및 그 제조법 특허" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">수지-Fe 금속 접합체 및 그 제조법 특허</h3></div>
+      </article></div>
+      <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-housing.webp" alt="전자기기용 외장하우징의 제조방법 특허" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">전자기기용 외장하우징의 제조방법 특허</h3></div>
+      </article></div>
+      <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-hetero.webp" alt="이종접합형 수지 금속 복합체 제조방법 특허" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">이종접합형 수지 금속 복합체 제조방법 특허</h3></div>
+      </article></div>
+      <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-tank.webp" alt="우수한 접합성을 가지는 가스 저장탱크 및 그 제조방법 특허" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">우수한 접합성을 가지는 가스 저장탱크 및 그 제조방법 특허</h3></div>
+      </article></div>
+      <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-mold.webp" alt="급가열 및 급냉각이 가능한 몰드를 이용한 수지 이송 성형방법 특허" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">급가열 및 급냉각이 가능한 몰드를 이용한 수지 이송 성형방법 특허</h3></div>
+      </article></div>
+      <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-toa-mark.jpg" alt="TOA 상표등록증" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">TOA 상표등록증</h3></div>
+      </article></div>
     </div>
     <h3 class="sec__sub">인증 · 수상</h3>
     <div class="grid grid--rows mt-6">
@@ -88,6 +144,10 @@ Footer        — wide — logo | company facts
         <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">ISO 14001 인증서</h3></div>
       </article></div>
       <div class="s2"><article class="pcard ">
+        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-iso45001.webp" alt="베트남 법인 ISO 45001 인증서" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">베트남 법인 ISO 45001 인증서</h3></div>
+      </article></div>
+      <div class="s2"><article class="pcard ">
         <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-award.jpg" alt="중소벤처기업부 장관표창장" loading="lazy"></div>
         <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">중소벤처기업부 장관표창장</h3></div>
       </article></div>
@@ -96,29 +156,14 @@ Footer        — wide — logo | company facts
         <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">창업스타기업 지정서</h3></div>
       </article></div>
       <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc pcard__img--contain"><img src="assets/img/pages/cert-toa-tri.jpg" alt="TOADENKA TRI-SYSTEM 협약서" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">TOADENKA TRI-SYSTEM 협약서</h3></div>
+        <div class="pcard__img pcard__img--doc pcard__img--contain"><img src="assets/img/pages/cert-toa-tri.jpg" alt="TOADENKA TRI‑SYSTEM 협약서" loading="lazy"></div>
+        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">TOADENKA TRI‑SYSTEM 협약서</h3></div>
       </article></div>
-<div class="s2"><article class="pcard ">
+      <div class="s2"><article class="pcard ">
         <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-sony-vn.jpg" alt="베트남 SONY GREEN PARTNER 인증서" loading="lazy"></div>
         <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">베트남 SONY GREEN PARTNER 인증서</h3></div>
       </article></div>
     </div>
-    <h3 class="sec__sub">특허 · 상표</h3>
-    <div class="grid grid--rows mt-6">
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-cooling.jpg" alt="냉각 모듈 및 그 제조방법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">냉각 모듈 및 그 제조방법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-patent-joint.jpg" alt="금속-수지 접합체 및 그 제조방법 특허" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">금속-수지 접합체 및 그 제조방법 특허</h3></div>
-      </article></div>
-      <div class="s2"><article class="pcard ">
-        <div class="pcard__img pcard__img--doc"><img src="assets/img/pages/cert-toa-mark.jpg" alt="TOA 상표등록증" loading="lazy"></div>
-        <div class="pcard__body"><h3 class="pcard__title pcard__title--sm">TOA 상표등록증</h3></div>
-      </article></div>
-</div>
   </div>
 </section>
 
@@ -148,11 +193,11 @@ Footer        — wide — logo | company facts
       <a class="footer__logo" href="index.html" aria-label="GEO Nation"><img src="assets/img/logo.png" alt="GEO Nation"></a>
       <div class="fcol">
         <ul class="flinks">
-          <li><a href="#">이용약관</a></li>
-          <li><a href="#">개인정보취급방침</a></li>
+          <li><a href="https://gcm-geonation.imweb.me/?mode=policy" target="_blank" rel="noopener">이용약관</a></li>
+          <li><a href="https://gcm-geonation.imweb.me/?mode=privacy" target="_blank" rel="noopener">개인정보처리방침</a></li>
         </ul>
         <dl>
-          <div class="frow"><dt>설립일</dt><dd>2014년 6월 19일</dd><dt>대표이사</dt><dd>김효진</dd><dt>이메일</dt><dd><a href="mailto:cs@geo-nation.com">cs@geo-nation.com</a></dd><dt>사업자등록번호</dt><dd>131-86-*****</dd></div>
+          <div class="frow"><dt>설립일</dt><dd>2014년 6월 19일</dd><dt>대표이사</dt><dd>김효진</dd><dt>이메일</dt><dd><a href="mailto:cs@geo-nation.com">cs@geo-nation.com</a></dd><dt>사업자등록번호</dt><dd>131-86-61678</dd></div>
           <div class="frow"><dt>주소</dt><dd>인천광역시 검단구 마중4로 9 지오네이션(주)</dd><dt>대표전화</dt><dd><a href="tel:0328584283">032) 858-4283</a></dd></div>
         </dl>
       </div>
@@ -161,6 +206,6 @@ Footer        — wide — logo | company facts
   </div>
 </footer>
 
-<script src="js/main.js?v=202611031343" defer></script>
+<script src="js/main.js?v=202612311400" defer></script>
 </body>
 </html>
