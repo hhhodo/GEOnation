@@ -489,14 +489,3 @@
   syncTop();
   toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
 })();
-
-/* 글로벌 버튼 (터치에서도 열리도록 클릭 토글) */
-(function () {
-  var g = document.querySelector('[data-global]');
-  if (!g) return;
-  var btn = g.querySelector('.global__btn');
-  function set(o) { g.classList.toggle('is-open', o); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); }
-  btn.addEventListener('click', function (e) { e.stopPropagation(); set(!g.classList.contains('is-open')); });
-  document.addEventListener('click', function (e) { if (!g.contains(e.target)) set(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
-})();
