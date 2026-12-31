@@ -734,3 +734,24 @@ requestAnimationFrame(tick);
 
 ;
 
+
+/* ---- scroll reveal (imweb snippet, targets [data-reveal]) ---- */
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    var n = 0;
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.style.setProperty('--sr-delay', Math.min(n++ * 0.12, 0.6) + 's');
+      e.target.classList.add('sr-in');
+      io.unobserve(e.target);
+    });
+  }, { threshold: 0, rootMargin: '0px 0px -12% 0px' });
+  function init() {
+    document.documentElement.classList.add('sr-on');
+    [].slice.call(document.querySelectorAll('[data-reveal]')).forEach(function (el) {
+      el.classList.add('sr'); el.setAttribute('data-sr', 'up'); io.observe(el);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();

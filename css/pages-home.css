@@ -1138,3 +1138,12 @@
     font-size: 16px !important;
   }
 }
+
+/* scroll reveal (imweb "스크롤 리빌" snippet) */
+html.sr-on body { overflow-x: clip; }
+html.sr-on .sr { opacity: 0; transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); transition-delay: var(--sr-delay, 0s); transform: translate3d(0, 60px, 0); }
+html.sr-on .sr.sr-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { html.sr-on .sr { opacity: 1 !important; transform: none !important; transition: none !important; } }
+
+/* imweb scales the page body to 85% between 761 and 1024px (tablet) */
+@media (min-width:761px) and (max-width:1024px){ main{zoom:.85;} }
